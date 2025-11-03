@@ -1,0 +1,3722 @@
+﻿LOAN MANAGEMENT CODE REFERENCE
+
+Generated on: 11/03/2025 11:49:34
+
+
+
+========================================
+
+FILE: bin\database\DatabaseConnection.class
+
+========================================
+
+Binary file (DatabaseConnection.class) - content not included.
+
+
+========================================
+
+FILE: bin\Main.class
+
+========================================
+
+Binary file (Main.class) - content not included.
+
+
+========================================
+
+FILE: bin\models\Customer.class
+
+========================================
+
+Binary file (Customer.class) - content not included.
+
+
+========================================
+
+FILE: bin\models\Loan.class
+
+========================================
+
+Binary file (Loan.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ApplyLoanFrame$1.class
+
+========================================
+
+Binary file (ApplyLoanFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ApplyLoanFrame.class
+
+========================================
+
+Binary file (ApplyLoanFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerFrame$1.class
+
+========================================
+
+Binary file (CustomerFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerFrame.class
+
+========================================
+
+Binary file (CustomerFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerLoansFrame$1.class
+
+========================================
+
+Binary file (CustomerLoansFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerLoansFrame.class
+
+========================================
+
+Binary file (CustomerLoansFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerMainFrame$1.class
+
+========================================
+
+Binary file (CustomerMainFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerMainFrame$2.class
+
+========================================
+
+Binary file (CustomerMainFrame$2.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerMainFrame.class
+
+========================================
+
+Binary file (CustomerMainFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerPaymentHistoryFrame$1.class
+
+========================================
+
+Binary file (CustomerPaymentHistoryFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\CustomerPaymentHistoryFrame.class
+
+========================================
+
+Binary file (CustomerPaymentHistoryFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\DashboardPanel.class
+
+========================================
+
+Binary file (DashboardPanel.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\EditCustomerFrame$1.class
+
+========================================
+
+Binary file (EditCustomerFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\EditCustomerFrame.class
+
+========================================
+
+Binary file (EditCustomerFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoanApplicationsFrame$1.class
+
+========================================
+
+Binary file (LoanApplicationsFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoanApplicationsFrame.class
+
+========================================
+
+Binary file (LoanApplicationsFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoanFrame$1.class
+
+========================================
+
+Binary file (LoanFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoanFrame.class
+
+========================================
+
+Binary file (LoanFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoginFrame$1.class
+
+========================================
+
+Binary file (LoginFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoginFrame$2.class
+
+========================================
+
+Binary file (LoginFrame$2.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoginFrame$3.class
+
+========================================
+
+Binary file (LoginFrame$3.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\LoginFrame.class
+
+========================================
+
+Binary file (LoginFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\MainFrame$1.class
+
+========================================
+
+Binary file (MainFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\MainFrame.class
+
+========================================
+
+Binary file (MainFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\MyApplicationsFrame$1.class
+
+========================================
+
+Binary file (MyApplicationsFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\MyApplicationsFrame.class
+
+========================================
+
+Binary file (MyApplicationsFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\PaymentFrame$1.class
+
+========================================
+
+Binary file (PaymentFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\PaymentFrame.class
+
+========================================
+
+Binary file (PaymentFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ReportsFrame$1.class
+
+========================================
+
+Binary file (ReportsFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ReportsFrame.class
+
+========================================
+
+Binary file (ReportsFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\SettingsFrame$1.class
+
+========================================
+
+Binary file (SettingsFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\SettingsFrame.class
+
+========================================
+
+Binary file (SettingsFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ViewCustomersFrame$1.class
+
+========================================
+
+Binary file (ViewCustomersFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ViewCustomersFrame.class
+
+========================================
+
+Binary file (ViewCustomersFrame.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ViewLoansFrame$1.class
+
+========================================
+
+Binary file (ViewLoansFrame$1.class) - content not included.
+
+
+========================================
+
+FILE: bin\views\ViewLoansFrame.class
+
+========================================
+
+Binary file (ViewLoansFrame.class) - content not included.
+
+
+========================================
+
+FILE: lib\mysql-connector-j-9.4.0.jar
+
+========================================
+
+Binary file (mysql-connector-j-9.4.0.jar) - content not included.
+
+
+========================================
+
+FILE: run.bat
+
+========================================
+
+@echo off
+cls
+echo ========================================
+echo Loan Management System
+echo ========================================
+echo.
+
+set MYSQL_JAR=lib\mysql-connector-j-9.4.0.jar
+
+if not exist %MYSQL_JAR% (
+    echo ERROR: MySQL Connector JAR not found!
+    echo Expected location: %MYSQL_JAR%
+    pause
+    exit /b 1
+)
+
+echo MySQL JAR found: %MYSQL_JAR%
+echo.
+
+if not exist bin mkdir bin
+
+echo Compiling Java files...
+javac -cp ".;%MYSQL_JAR%" -d bin src\database\*.java src\models\*.java src\views\*.java src\Main.java
+
+if %errorlevel% neq 0 (
+    echo.
+    echo Compilation failed!
+    pause
+    exit /b %errorlevel%
+)
+
+echo Compilation successful!
+echo.
+echo Starting application...
+echo ========================================
+java -cp ".;bin;%MYSQL_JAR%" Main
+pause
+
+
+
+========================================
+
+FILE: src\database\DatabaseConnection.java
+
+========================================
+
+package database;
+
+import java.sql.*;
+
+public class DatabaseConnection {
+    private static final String URL = "jdbc:mysql://localhost:3306/loan_management_system";
+    private static final String USER = "root";
+    private static final String PASSWORD = ********;
+    
+    public static Connection getConnection() throws SQLException {
+        try {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            return DriverManager.getConnection(URL, USER, PASSWORD);
+        } catch (ClassNotFoundException e) {
+            throw new SQLException("MySQL Driver not found", e);
+        }
+    }
+}
+
+
+
+========================================
+
+FILE: src\Main.java
+
+========================================
+
+import views.LoginFrame;
+
+public class Main {
+    public static void main(String[] args) {
+        LoginFrame loginFrame = new LoginFrame();
+        loginFrame.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\models\Customer.java
+
+========================================
+
+package models;
+
+public class Customer {
+    private int customerId;
+    private String firstName;
+    private String lastName;
+    private String email;
+    private String phone;
+    private String address;
+    
+    // Constructors
+    public Customer() {}
+    
+    public Customer(String firstName, String lastName, String email, 
+                   String phone, String address) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.email = email;
+        this.phone = phone;
+        this.address = address;
+    }
+    
+    // Getters and Setters
+    public int getCustomerId() { return customerId; }
+    public void setCustomerId(int customerId) { this.customerId = customerId; }
+    
+    public String getFirstName() { return firstName; }
+    public void setFirstName(String firstName) { this.firstName = firstName; }
+    
+    public String getLastName() { return lastName; }
+    public void setLastName(String lastName) { this.lastName = lastName; }
+    
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+    
+    public String getPhone() { return phone; }
+    public void setPhone(String phone) { this.phone = phone; }
+    
+    public String getAddress() { return address; }
+    public void setAddress(String address) { this.address = address; }
+}
+
+
+
+========================================
+
+FILE: src\models\Loan.java
+
+========================================
+
+package models;
+
+import java.sql.Date;
+
+public class Loan {
+    private int loanId;
+    private int customerId;
+    private double loanAmount;
+    private double interestRate;
+    private int loanTerm;
+    private Date startDate;
+    private Date endDate;
+    private String status;
+    
+    // Constructors
+    public Loan() {}
+    
+    public Loan(int customerId, double loanAmount, double interestRate, 
+                int loanTerm, Date startDate, Date endDate) {
+        this.customerId = customerId;
+        this.loanAmount = loanAmount;
+        this.interestRate = interestRate;
+        this.loanTerm = loanTerm;
+        this.startDate = startDate;
+        this.endDate = endDate;
+        this.status = "ACTIVE";
+    }
+    
+    // Getters and Setters
+    public int getLoanId() { return loanId; }
+    public void setLoanId(int loanId) { this.loanId = loanId; }
+    
+    public int getCustomerId() { return customerId; }
+    public void setCustomerId(int customerId) { this.customerId = customerId; }
+    
+    public double getLoanAmount() { return loanAmount; }
+    public void setLoanAmount(double loanAmount) { this.loanAmount = loanAmount; }
+    
+    public double getInterestRate() { return interestRate; }
+    public void setInterestRate(double interestRate) { this.interestRate = interestRate; }
+    
+    public int getLoanTerm() { return loanTerm; }
+    public void setLoanTerm(int loanTerm) { this.loanTerm = loanTerm; }
+    
+    public Date getStartDate() { return startDate; }
+    public void setStartDate(Date startDate) { this.startDate = startDate; }
+    
+    public Date getEndDate() { return endDate; }
+    public void setEndDate(Date endDate) { this.endDate = endDate; }
+    
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
+}
+
+
+
+========================================
+
+FILE: src\views\ApplyLoanFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class ApplyLoanFrame extends Frame {
+    private int customerId;
+    private TextField tfLoanAmount, tfLoanTerm, tfPurpose;
+    private TextField tfMonthlyIncome, tfEmployer;
+    private TextArea taRemarks;
+    private Label lblEMI, lblTotalAmount, lblInterestRate;
+    private Button btnCalculate, btnApply, btnCancel;
+    private double interestRate = 12.0; // Default interest rate
+    
+    public ApplyLoanFrame(int customerId) {
+        this.customerId = customerId;
+        setTitle("Loan Application Form");
+        setSize(650, 550);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        setBackground(Color.WHITE);
+        
+        // Title
+        Label lblTitle = new Label("New Loan Application", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 20));
+        lblTitle.setBounds(200, 40, 250, 30);
+        lblTitle.setForeground(new Color(33, 150, 243));
+        
+        // Application Details Section
+        Label lblAppSection = new Label("Loan Details:");
+        lblAppSection.setFont(new Font("Arial", Font.BOLD, 14));
+        lblAppSection.setBounds(50, 90, 150, 25);
+        
+        Label lblAmount = new Label("Loan Amount ($):");
+        lblAmount.setBounds(50, 120, 120, 25);
+        tfLoanAmount = new TextField();
+        tfLoanAmount.setBounds(180, 120, 150, 25);
+        
+        Label lblTerm = new Label("Term (months):");
+        lblTerm.setBounds(50, 160, 120, 25);
+        tfLoanTerm = new TextField();
+        tfLoanTerm.setBounds(180, 160, 150, 25);
+        
+        Label lblPurpose = new Label("Loan Purpose:");
+        lblPurpose.setBounds(50, 200, 120, 25);
+        tfPurpose = new TextField();
+        tfPurpose.setBounds(180, 200, 400, 25);
+        
+        // Applicant Details Section
+        Label lblAppDetailsSection = new Label("Applicant Details:");
+        lblAppDetailsSection.setFont(new Font("Arial", Font.BOLD, 14));
+        lblAppDetailsSection.setBounds(50, 240, 150, 25);
+        
+        Label lblIncome = new Label("Monthly Income ($):");
+        lblIncome.setBounds(50, 270, 120, 25);
+        tfMonthlyIncome = new TextField();
+        tfMonthlyIncome.setBounds(180, 270, 150, 25);
+        
+        Label lblEmployer = new Label("Employer:");
+        lblEmployer.setBounds(50, 310, 120, 25);
+        tfEmployer = new TextField();
+        tfEmployer.setBounds(180, 310, 400, 25);
+        
+        Label lblRemarks = new Label("Additional Info:");
+        lblRemarks.setBounds(50, 350, 120, 25);
+        taRemarks = new TextArea();
+        taRemarks.setBounds(180, 350, 400, 60);
+        
+        // Calculation Display
+        Panel calcPanel = new Panel();
+        calcPanel.setBounds(350, 100, 250, 120);
+        calcPanel.setBackground(new Color(245, 245, 245));
+        calcPanel.setLayout(null);
+        
+        lblInterestRate = new Label("Interest Rate: " + interestRate + "% p.a.");
+        lblInterestRate.setBounds(10, 10, 230, 25);
+        lblInterestRate.setFont(new Font("Arial", Font.BOLD, 12));
+        
+        lblEMI = new Label("Monthly EMI: $0.00");
+        lblEMI.setBounds(10, 40, 230, 25);
+        lblEMI.setForeground(new Color(0, 128, 0));
+        lblEMI.setFont(new Font("Arial", Font.BOLD, 14));
+        
+        lblTotalAmount = new Label("Total Payable: $0.00");
+        lblTotalAmount.setBounds(10, 70, 230, 25);
+        lblTotalAmount.setForeground(new Color(255, 87, 34));
+        lblTotalAmount.setFont(new Font("Arial", Font.BOLD, 12));
+        
+        calcPanel.add(lblInterestRate);
+        calcPanel.add(lblEMI);
+        calcPanel.add(lblTotalAmount);
+        
+        // Buttons
+        btnCalculate = new Button("Calculate EMI");
+        btnCalculate.setBounds(180, 430, 100, 30);
+        btnCalculate.setBackground(new Color(33, 150, 243));
+        btnCalculate.setForeground(Color.WHITE);
+        btnCalculate.addActionListener(e -> calculateEMI());
+        
+        btnApply = new Button("Submit Application");
+        btnApply.setBounds(300, 430, 130, 30);
+        btnApply.setBackground(new Color(76, 175, 80));
+        btnApply.setForeground(Color.WHITE);
+        btnApply.addActionListener(e -> submitApplication());
+        
+        btnCancel = new Button("Cancel");
+        btnCancel.setBounds(450, 430, 80, 30);
+        btnCancel.setBackground(new Color(244, 67, 54));
+        btnCancel.setForeground(Color.WHITE);
+        btnCancel.addActionListener(e -> dispose());
+        
+        // Info Label
+        Label lblInfo = new Label("* All loan applications are subject to approval");
+        lblInfo.setBounds(50, 480, 300, 20);
+        lblInfo.setForeground(Color.GRAY);
+        lblInfo.setFont(new Font("Arial", Font.ITALIC, 11));
+        
+        // Add all components
+        add(lblTitle);
+        add(lblAppSection);
+        add(lblAmount); add(tfLoanAmount);
+        add(lblTerm); add(tfLoanTerm);
+        add(lblPurpose); add(tfPurpose);
+        add(lblAppDetailsSection);
+        add(lblIncome); add(tfMonthlyIncome);
+        add(lblEmployer); add(tfEmployer);
+        add(lblRemarks); add(taRemarks);
+        add(calcPanel);
+        add(btnCalculate); add(btnApply); add(btnCancel);
+        add(lblInfo);
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void calculateEMI() {
+        try {
+            double principal = Double.parseDouble(tfLoanAmount.getText());
+            double monthlyRate = interestRate / 100 / 12;
+            int term = Integer.parseInt(tfLoanTerm.getText());
+            
+            double emi = (principal * monthlyRate * Math.pow(1 + monthlyRate, term)) / 
+                        (Math.pow(1 + monthlyRate, term) - 1);
+            
+            double totalAmount = emi * term;
+            double totalInterest = totalAmount - principal;
+            
+            lblEMI.setText("Monthly EMI: $" + String.format("%.2f", emi));
+            lblTotalAmount.setText("Total Payable: $" + String.format("%.2f", totalAmount));
+            
+        } catch (NumberFormatException e) {
+            showMessage("Please enter valid numeric values!");
+        }
+    }
+    
+    private void submitApplication() {
+        // Validate required fields
+        if (tfLoanAmount.getText().isEmpty() || tfLoanTerm.getText().isEmpty() ||
+            tfPurpose.getText().isEmpty() || tfMonthlyIncome.getText().isEmpty()) {
+            showMessage("Please fill all required fields!");
+            return;
+        }
+        
+        try {
+            String sql = "INSERT INTO loan_applications (customer_id, loan_amount, interest_rate, " +
+                        "loan_term, purpose, monthly_income, employer, remarks, status) " +
+                        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'PENDING')";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
+                
+                pst.setInt(1, customerId);
+                pst.setDouble(2, Double.parseDouble(tfLoanAmount.getText()));
+                pst.setDouble(3, interestRate);
+                pst.setInt(4, Integer.parseInt(tfLoanTerm.getText()));
+                pst.setString(5, tfPurpose.getText());
+                pst.setDouble(6, Double.parseDouble(tfMonthlyIncome.getText()));
+                pst.setString(7, tfEmployer.getText());
+                pst.setString(8, taRemarks.getText());
+                
+                pst.executeUpdate();
+                
+                ResultSet rs = pst.getGeneratedKeys();
+                if (rs.next()) {
+                    int applicationId = rs.getInt(1);
+                    showSuccessDialog(applicationId);
+                }
+                
+            }
+        } catch (SQLException e) {
+            showMessage("Error submitting application: " + e.getMessage());
+        } catch (NumberFormatException e) {
+            showMessage("Please enter valid numeric values!");
+        }
+    }
+    
+    private void showSuccessDialog(int applicationId) {
+        Dialog dialog = new Dialog(this, "Application Submitted", true);
+        dialog.setLayout(null);
+        dialog.setSize(400, 200);
+        dialog.setLocationRelativeTo(this);
+        
+        Label lblSuccess = new Label("Application Submitted Successfully!", Label.CENTER);
+        lblSuccess.setBounds(50, 50, 300, 25);
+        lblSuccess.setFont(new Font("Arial", Font.BOLD, 14));
+        lblSuccess.setForeground(new Color(76, 175, 80));
+        
+        Label lblAppId = new Label("Application ID: #" + applicationId, Label.CENTER);
+        lblAppId.setBounds(50, 80, 300, 25);
+        
+        Label lblInfo = new Label("You will be notified once reviewed.", Label.CENTER);
+        lblInfo.setBounds(50, 110, 300, 25);
+        
+        Button btnOK = new Button("OK");
+        btnOK.setBounds(160, 150, 80, 30);
+        btnOK.addActionListener(e -> {
+            dialog.dispose();
+            dispose();
+        });
+        
+        dialog.add(lblSuccess);
+        dialog.add(lblAppId);
+        dialog.add(lblInfo);
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\CustomerFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+import models.Customer;
+
+public class CustomerFrame extends Frame {
+    private TextField tfFirstName, tfLastName, tfEmail, tfPhone;
+    private TextArea taAddress;
+    private Button btnAdd, btnClear, btnClose;
+    
+    public CustomerFrame() {
+        setTitle("Customer Management");
+        setSize(500, 400);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        // Labels and TextFields
+        Label lblTitle = new Label("Add New Customer", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(150, 40, 200, 30);
+        
+        Label lblFirstName = new Label("First Name:");
+        lblFirstName.setBounds(50, 90, 100, 25);
+        tfFirstName = new TextField();
+        tfFirstName.setBounds(160, 90, 280, 25);
+        
+        Label lblLastName = new Label("Last Name:");
+        lblLastName.setBounds(50, 130, 100, 25);
+        tfLastName = new TextField();
+        tfLastName.setBounds(160, 130, 280, 25);
+        
+        Label lblEmail = new Label("Email:");
+        lblEmail.setBounds(50, 170, 100, 25);
+        tfEmail = new TextField();
+        tfEmail.setBounds(160, 170, 280, 25);
+        
+        Label lblPhone = new Label("Phone:");
+        lblPhone.setBounds(50, 210, 100, 25);
+        tfPhone = new TextField();
+        tfPhone.setBounds(160, 210, 280, 25);
+        
+        Label lblAddress = new Label("Address:");
+        lblAddress.setBounds(50, 250, 100, 25);
+        taAddress = new TextArea();
+        taAddress.setBounds(160, 250, 280, 60);
+        
+        // Buttons
+        btnAdd = new Button("Add Customer");
+        btnAdd.setBounds(120, 330, 100, 30);
+        btnAdd.addActionListener(e -> addCustomer());
+        
+        btnClear = new Button("Clear");
+        btnClear.setBounds(240, 330, 80, 30);
+        btnClear.addActionListener(e -> clearFields());
+        
+        btnClose = new Button("Close");
+        btnClose.setBounds(340, 330, 80, 30);
+        btnClose.addActionListener(e -> dispose());
+        
+        // Add components
+        add(lblTitle);
+        add(lblFirstName); add(tfFirstName);
+        add(lblLastName); add(tfLastName);
+        add(lblEmail); add(tfEmail);
+        add(lblPhone); add(tfPhone);
+        add(lblAddress); add(taAddress);
+        add(btnAdd); add(btnClear); add(btnClose);
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void addCustomer() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(
+                 "INSERT INTO customers (first_name, last_name, email, phone, address) VALUES (?, ?, ?, ?, ?)")) {
+            
+            pst.setString(1, tfFirstName.getText());
+            pst.setString(2, tfLastName.getText());
+            pst.setString(3, tfEmail.getText());
+            pst.setString(4, tfPhone.getText());
+            pst.setString(5, taAddress.getText());
+            
+            pst.executeUpdate();
+            showMessage("Customer added successfully!");
+            clearFields();
+        } catch (SQLException e) {
+            showMessage("Error: " + e.getMessage());
+        }
+    }
+    
+    private void clearFields() {
+        tfFirstName.setText("");
+        tfLastName.setText("");
+        tfEmail.setText("");
+        tfPhone.setText("");
+        taAddress.setText("");
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(300, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\CustomerLoansFrame.java
+
+========================================
+
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class CustomerLoansFrame extends Frame {
+    private int customerId;
+    private List loanList;
+    private TextArea taLoanDetails;
+    
+    public CustomerLoansFrame(int customerId) {
+        this.customerId = customerId;
+        setTitle("My Loans");
+        setSize(600, 400);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("My Loan Details", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(200, 40, 200, 30);
+        
+        Label lblLoans = new Label("Your Loans:");
+        lblLoans.setBounds(50, 80, 100, 25);
+        
+        loanList = new List();
+        loanList.setBounds(50, 110, 500, 100);
+        loanList.addItemListener(e -> showLoanDetails());
+        
+        Label lblDetails = new Label("Loan Details:");
+        lblDetails.setBounds(50, 220, 100, 25);
+        
+        taLoanDetails = new TextArea();
+        taLoanDetails.setBounds(50, 250, 500, 100);
+        taLoanDetails.setEditable(false);
+        
+        Button btnClose = new Button("Close");
+        btnClose.setBounds(260, 360, 80, 30);
+        btnClose.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblLoans);
+        add(loanList);
+        add(lblDetails);
+        add(taLoanDetails);
+        add(btnClose);
+        
+        loadLoans();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadLoans() {
+        loanList.removeAll();
+        
+        String sql = "SELECT * FROM loans WHERE customer_id = ?";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            pst.setInt(1, customerId);
+            ResultSet rs = pst.executeQuery();
+            
+            while (rs.next()) {
+                String loan = "Loan #" + rs.getInt("loan_id") + 
+                             " - Amount: $" + rs.getDouble("loan_amount") + 
+                             " - Status: " + rs.getString("status");
+                loanList.add(loan);
+            }
+            
+            if (loanList.getItemCount() == 0) {
+                loanList.add("No loans found");
+            }
+            
+        } catch (SQLException e) {
+            loanList.add("Error loading loans: " + e.getMessage());
+        }
+    }
+    
+    private void showLoanDetails() {
+        String selected = loanList.getSelectedItem();
+        if (selected != null && !selected.equals("No loans found")) {
+            int loanId = Integer.parseInt(selected.split("#")[1].split(" ")[0]);
+            
+            String sql = "SELECT * FROM loans WHERE loan_id = ?";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql)) {
+                
+                pst.setInt(1, loanId);
+                ResultSet rs = pst.executeQuery();
+                
+                if (rs.next()) {
+                    double principal = rs.getDouble("loan_amount");
+                    double rate = rs.getDouble("interest_rate");
+                    int term = rs.getInt("loan_term");
+                    
+                    String details = "Loan Amount: $" + principal + "\n" +
+                                   "Interest Rate: " + rate + "%\n" +
+                                   "Term: " + term + " months\n" +
+                                   "Start Date: " + rs.getDate("start_date") + "\n" +
+                                   "End Date: " + rs.getDate("end_date") + "\n" +
+                                   "Status: " + rs.getString("status");
+                    
+                    taLoanDetails.setText(details);
+                }
+            } catch (SQLException e) {
+                taLoanDetails.setText("Error: " + e.getMessage());
+            }
+        }
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\CustomerMainFrame.java
+
+========================================
+
+package views;
+
+import database.DatabaseConnection;
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+
+public class CustomerMainFrame extends Frame {
+    private String username;
+    private int customerId;
+    
+    public CustomerMainFrame(String username) {
+        this.username = username;
+        setTitle("Loan Management System - Customer Portal");
+        setSize(800, 600);
+        setLayout(new BorderLayout());
+        setLocationRelativeTo(null);
+        
+        // Get customer ID from username
+        getCustomerId();
+        
+        // Menu Bar
+        MenuBar menuBar = new MenuBar();
+        
+        Menu fileMenu = new Menu("File");
+        MenuItem exitItem = new MenuItem("Logout");
+        exitItem.addActionListener(e -> {
+            dispose();
+            new LoginFrame().setVisible(true);
+        });
+        fileMenu.add(exitItem);
+        
+        Menu accountMenu = new Menu("My Account");
+        MenuItem viewProfileItem = new MenuItem("View Profile");
+        MenuItem viewLoansItem = new MenuItem("My Loans");
+        MenuItem viewPaymentsItem = new MenuItem("My Payments");
+        
+        accountMenu.add(viewProfileItem);
+        accountMenu.add(viewLoansItem);
+        accountMenu.add(viewPaymentsItem);
+        
+        menuBar.add(fileMenu);
+        menuBar.add(accountMenu);
+        setMenuBar(menuBar);
+        
+        // Main Panel
+        Panel mainPanel = new Panel();
+        mainPanel.setLayout(new GridLayout(2, 2, 20, 20));
+        mainPanel.setBackground(Color.LIGHT_GRAY);
+        
+        Button btnMyLoans = new Button("My Loans");
+        btnMyLoans.setFont(new Font("Arial", Font.BOLD, 16));
+        btnMyLoans.addActionListener(e -> new CustomerLoansFrame(customerId).setVisible(true));
+        // Add new button in the grid
+Button btnMyApplications = new Button("My Applications");
+btnMyApplications.setFont(new Font("Arial", Font.BOLD, 16));
+btnMyApplications.addActionListener(e -> new MyApplicationsFrame(customerId).setVisible(true));
+
+// Replace one of the existing buttons or adjust the grid
+
+        Button btnMyPayments = new Button("My Payments");
+        btnMyPayments.setFont(new Font("Arial", Font.BOLD, 16));
+        btnMyPayments.addActionListener(e -> new CustomerPaymentHistoryFrame(customerId).setVisible(true));
+        
+        Button btnApplyLoan = new Button("Apply for Loan");
+        btnApplyLoan.setFont(new Font("Arial", Font.BOLD, 16));
+       btnApplyLoan.addActionListener(e -> new ApplyLoanFrame(customerId).setVisible(true));
+        
+        Button btnProfile = new Button("My Profile");
+        btnProfile.setFont(new Font("Arial", Font.BOLD, 16));
+        btnProfile.addActionListener(e -> showCustomerProfile());
+        
+        mainPanel.add(btnMyLoans);
+        mainPanel.add(btnMyPayments);
+        mainPanel.add(btnApplyLoan);
+        mainPanel.add(btnProfile);
+        
+        add(mainPanel, BorderLayout.CENTER);
+        
+        // Status Bar
+        Label statusBar = new Label("Welcome " + username + " - Customer Portal");
+        statusBar.setBackground(Color.GRAY);
+        statusBar.setForeground(Color.WHITE);
+        add(statusBar, BorderLayout.SOUTH);
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                System.exit(0);
+            }
+        });
+    }
+    
+    private void getCustomerId() {
+    try (Connection conn = DatabaseConnection.getConnection()) {
+        // First check if users table has customer_id column
+        DatabaseMetaData meta = conn.getMetaData();
+        ResultSet rsColumns = meta.getColumns(null, null, "users", "customer_id");
+        
+        if (rsColumns.next()) {
+            // Column exists, use it
+            PreparedStatement pst = conn.prepareStatement(
+                "SELECT customer_id FROM users WHERE username = ?");
+            pst.setString(1, username);
+            ResultSet rs = pst.executeQuery();
+            
+            if (rs.next()) {
+                customerId = rs.getInt("customer_id");
+                if (rs.wasNull() || customerId == 0) {
+                    createCustomerForUser();
+                }
+            }
+        } else {
+            // Column doesn't exist, try to match by email
+            PreparedStatement pst = conn.prepareStatement(
+                "SELECT customer_id FROM customers WHERE email LIKE ? OR first_name = ?");
+            pst.setString(1, "%" + username + "%");
+            pst.setString(2, username);
+            ResultSet rs = pst.executeQuery();
+            
+            if (rs.next()) {
+                customerId = rs.getInt("customer_id");
+            } else {
+                // No customer found, create one
+                createCustomerForUser();
+            }
+        }
+    } catch (SQLException e) {
+        e.printStackTrace();
+        showMessage("Error getting customer information: " + e.getMessage());
+        customerId = 0;
+    }
+}
+
+private void createCustomerForUser() {
+    Dialog dialog = new Dialog(this, "Create Customer Profile", true);
+    dialog.setSize(450, 350);
+    dialog.setLayout(null);
+    dialog.setLocationRelativeTo(this);
+    
+    Label lblInfo = new Label("No customer profile found. Please create one:");
+    lblInfo.setBounds(50, 50, 350, 25);
+    lblInfo.setForeground(Color.RED);
+    
+    Label lblFirstName = new Label("First Name:");
+    lblFirstName.setBounds(50, 90, 80, 25);
+    TextField tfFirstName = new TextField();
+    tfFirstName.setBounds(140, 90, 250, 25);
+    
+    Label lblLastName = new Label("Last Name:");
+    lblLastName.setBounds(50, 130, 80, 25);
+    TextField tfLastName = new TextField();
+    tfLastName.setBounds(140, 130, 250, 25);
+    
+    Label lblEmail = new Label("Email:");
+    lblEmail.setBounds(50, 170, 80, 25);
+    TextField tfEmail = new TextField(username + "@email.com");
+    tfEmail.setBounds(140, 170, 250, 25);
+    
+    Label lblPhone = new Label("Phone:");
+    lblPhone.setBounds(50, 210, 80, 25);
+    TextField tfPhone = new TextField();
+    tfPhone.setBounds(140, 210, 250, 25);
+    
+    Label lblAddress = new Label("Address:");
+    lblAddress.setBounds(50, 250, 80, 25);
+    TextField tfAddress = new TextField();
+    tfAddress.setBounds(140, 250, 250, 25);
+    
+    Button btnCreate = new Button("Create Profile");
+    btnCreate.setBounds(140, 300, 100, 30);
+    btnCreate.addActionListener(e -> {
+        if (tfFirstName.getText().isEmpty() || tfLastName.getText().isEmpty()) {
+            showMessage("Please fill in all required fields!");
+            return;
+        }
+        
+        try (Connection conn = DatabaseConnection.getConnection()) {
+            // Insert customer
+            PreparedStatement pst1 = conn.prepareStatement(
+                "INSERT INTO customers (first_name, last_name, email, phone, address) VALUES (?, ?, ?, ?, ?)",
+                Statement.RETURN_GENERATED_KEYS);
+            
+            pst1.setString(1, tfFirstName.getText());
+            pst1.setString(2, tfLastName.getText());
+            pst1.setString(3, tfEmail.getText());
+            pst1.setString(4, tfPhone.getText());
+            pst1.setString(5, tfAddress.getText());
+            pst1.executeUpdate();
+            
+            ResultSet rs = pst1.getGeneratedKeys();
+            if (rs.next()) {
+                customerId = rs.getInt(1);
+                
+                // Try to update user with customer_id if column exists
+                try {
+                    PreparedStatement pst2 = conn.prepareStatement(
+                        "UPDATE users SET customer_id = ? WHERE username = ?");
+                    pst2.setInt(1, customerId);
+                    pst2.setString(2, username);
+                    pst2.executeUpdate();
+                } catch (SQLException ex) {
+                    // Column might not exist, continue anyway
+                    System.out.println("Could not update user customer_id: " + ex.getMessage());
+                }
+            }
+            
+            dialog.dispose();
+            showMessage("Customer profile created successfully!");
+            
+            // Refresh the main frame
+            refreshCustomerInfo();
+            
+        } catch (SQLException ex) {
+            showMessage("Error creating profile: " + ex.getMessage());
+        }
+    });
+    
+    Button btnCancel = new Button("Cancel");
+    btnCancel.setBounds(260, 300, 80, 30);
+    btnCancel.addActionListener(e -> {
+        dialog.dispose();
+        dispose();
+        new LoginFrame().setVisible(true);
+    });
+    
+    dialog.add(lblInfo);
+    dialog.add(lblFirstName); dialog.add(tfFirstName);
+    dialog.add(lblLastName); dialog.add(tfLastName);
+    dialog.add(lblEmail); dialog.add(tfEmail);
+    dialog.add(lblPhone); dialog.add(tfPhone);
+    dialog.add(lblAddress); dialog.add(tfAddress);
+    dialog.add(btnCreate);
+    dialog.add(btnCancel);
+    
+    dialog.addWindowListener(new WindowAdapter() {
+        public void windowClosing(WindowEvent e) {
+            dialog.dispose();
+            dispose();
+            new LoginFrame().setVisible(true);
+        }
+    });
+    
+    dialog.setVisible(true);
+}
+
+private void refreshCustomerInfo() {
+    // Update the status bar with customer info
+    Component[] components = getComponents();
+    for (Component comp : components) {
+        if (comp instanceof Label && comp.getBounds().y == getHeight() - 30) {
+            ((Label)comp).setText("Welcome " + username + " - Customer ID: " + customerId);
+            break;
+        }
+    }
+}
+
+    
+    private void showCustomerProfile() {
+        if (customerId == 0) {
+            showMessage("No customer profile found for this user!");
+            return;
+        }
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(
+                 "SELECT * FROM customers WHERE customer_id = ?")) {
+            
+            pst.setInt(1, customerId);
+            ResultSet rs = pst.executeQuery();
+            
+            if (rs.next()) {
+                String profile = "Customer Profile\n\n" +
+                               "Name: " + rs.getString("first_name") + " " + 
+                               rs.getString("last_name") + "\n" +
+                               "Email: " + rs.getString("email") + "\n" +
+                               "Phone: " + rs.getString("phone") + "\n" +
+                               "Address: " + rs.getString("address");
+                
+                showMessage(profile);
+            }
+        } catch (SQLException e) {
+            showMessage("Error loading profile: " + e.getMessage());
+        }
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Information", true);
+        dialog.setLayout(new BorderLayout());
+        dialog.setSize(400, 300);
+        dialog.setLocationRelativeTo(this);
+        
+        TextArea ta = new TextArea(message);
+        ta.setEditable(false);
+        dialog.add(ta, BorderLayout.CENTER);
+        
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        Panel p = new Panel();
+        p.add(btnOK);
+        dialog.add(p, BorderLayout.SOUTH);
+        
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\CustomerPaymentHistoryFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class CustomerPaymentHistoryFrame extends Frame {
+    private int customerId;
+    private List paymentList;
+    private TextArea taPaymentDetails;
+    
+    public CustomerPaymentHistoryFrame(int customerId) {
+        this.customerId = customerId;
+        setTitle("My Payment History");
+        setSize(700, 500);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("Payment History", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(250, 40, 200, 30);
+        
+        Label lblPayments = new Label("Your Payments:");
+        lblPayments.setBounds(50, 80, 100, 25);
+        
+        paymentList = new List();
+        paymentList.setBounds(50, 110, 600, 200);
+        paymentList.addItemListener(e -> showPaymentDetails());
+        
+        Label lblDetails = new Label("Payment Details:");
+        lblDetails.setBounds(50, 320, 100, 25);
+        
+        taPaymentDetails = new TextArea();
+        taPaymentDetails.setBounds(50, 350, 600, 100);
+        taPaymentDetails.setEditable(false);
+        
+        Button btnClose = new Button("Close");
+        btnClose.setBounds(310, 460, 80, 30);
+        btnClose.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblPayments);
+        add(paymentList);
+        add(lblDetails);
+        add(taPaymentDetails);
+        add(btnClose);
+        
+        loadPayments();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadPayments() {
+        paymentList.removeAll();
+        
+        String sql = "SELECT p.*, l.loan_amount FROM payments p " +
+                    "JOIN loans l ON p.loan_id = l.loan_id " +
+                    "WHERE l.customer_id = ? " +
+                    "ORDER BY p.payment_date DESC";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            pst.setInt(1, customerId);
+            ResultSet rs = pst.executeQuery();
+            
+            double totalPaid = 0;
+            
+            while (rs.next()) {
+                String payment = "Payment #" + rs.getInt("payment_id") + 
+                               " - Date: " + rs.getDate("payment_date") + 
+                               " - Amount: $" + rs.getDouble("payment_amount") + 
+                               " - Loan #" + rs.getInt("loan_id");
+                paymentList.add(payment);
+                totalPaid += rs.getDouble("payment_amount");
+            }
+            
+            if (paymentList.getItemCount() == 0) {
+                paymentList.add("No payments found");
+            } else {
+                paymentList.add("-----------------------------------");
+                paymentList.add("Total Paid: $" + String.format("%.2f", totalPaid));
+            }
+            
+        } catch (SQLException e) {
+            paymentList.add("Error loading payments: " + e.getMessage());
+        }
+    }
+    
+    private void showPaymentDetails() {
+        String selected = paymentList.getSelectedItem();
+        if (selected != null && selected.startsWith("Payment #")) {
+            int paymentId = Integer.parseInt(selected.split("#")[1].split(" ")[0]);
+            
+            String sql = "SELECT p.*, l.loan_amount FROM payments p " +
+                        "JOIN loans l ON p.loan_id = l.loan_id " +
+                        "WHERE p.payment_id = ?";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql)) {
+                
+                pst.setInt(1, paymentId);
+                ResultSet rs = pst.executeQuery();
+                
+                if (rs.next()) {
+                    String details = "Payment ID: " + rs.getInt("payment_id") + "\n" +
+                                   "Loan ID: " + rs.getInt("loan_id") + "\n" +
+                                   "Payment Date: " + rs.getDate("payment_date") + "\n" +
+                                   "Amount Paid: $" + rs.getDouble("payment_amount") + "\n" +
+                                   "Payment Method: " + rs.getString("payment_method") + "\n" +
+                                   "Remarks: " + rs.getString("remarks") + "\n" +
+                                   "Recorded On: " + rs.getTimestamp("created_date");
+                    
+                    taPaymentDetails.setText(details);
+                }
+            } catch (SQLException e) {
+                taPaymentDetails.setText("Error: " + e.getMessage());
+            }
+        }
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\DashboardPanel.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class DashboardPanel extends Panel {
+    
+    public DashboardPanel() {
+        setLayout(new GridLayout(2, 3, 10, 10));
+        setBackground(Color.WHITE);
+        
+        // Add statistics panels
+        add(createStatPanel("Total Customers", getTotalCustomers(), Color.BLUE));
+        add(createStatPanel("Active Loans", getActiveLoanCount(), Color.GREEN));
+        add(createStatPanel("Total Loan Amount", getTotalLoanAmount(), Color.ORANGE));
+        add(createStatPanel("Total Payments", getTotalPayments(), Color.CYAN));
+        add(createStatPanel("Pending Amount", getPendingAmount(), Color.RED));
+        add(createStatPanel("Today's Collection", getTodayCollection(), Color.MAGENTA));
+    }
+    
+    private Panel createStatPanel(String title, String value, Color color) {
+        Panel panel = new Panel();
+        panel.setLayout(new BorderLayout());
+        panel.setBackground(color);
+        
+        Label lblTitle = new Label(title, Label.CENTER);
+        lblTitle.setForeground(Color.WHITE);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 14));
+        
+        Label lblValue = new Label(value, Label.CENTER);
+        lblValue.setForeground(Color.WHITE);
+        lblValue.setFont(new Font("Arial", Font.BOLD, 20));
+        
+        panel.add(lblTitle, BorderLayout.NORTH);
+        panel.add(lblValue, BorderLayout.CENTER);
+        
+        return panel;
+    }
+    
+    private String getTotalCustomers() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery("SELECT COUNT(*) FROM customers")) {
+            
+            if (rs.next()) {
+                return String.valueOf(rs.getInt(1));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return "0";
+    }
+    
+    private String getActiveLoanCount() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery("SELECT COUNT(*) FROM loans WHERE status = 'ACTIVE'")) {
+            
+            if (rs.next()) {
+                return String.valueOf(rs.getInt(1));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return "0";
+    }
+    
+    private String getTotalLoanAmount() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery("SELECT SUM(loan_amount) FROM loans")) {
+            
+            if (rs.next()) {
+                return "$" + String.format("%.2f", rs.getDouble(1));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return "$0.00";
+    }
+    
+    private String getTotalPayments() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery("SELECT SUM(payment_amount) FROM payments")) {
+            
+            if (rs.next()) {
+                return "$" + String.format("%.2f", rs.getDouble(1));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return "$0.00";
+    }
+    
+    private String getPendingAmount() {
+        // This is a simplified calculation
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement()) {
+            
+            // Get total payable amount (simplified - should calculate actual EMI total)
+            ResultSet rs1 = stmt.executeQuery("SELECT SUM(loan_amount * 1.1) FROM loans WHERE status = 'ACTIVE'");
+            double totalPayable = 0;
+            if (rs1.next()) {
+                totalPayable = rs1.getDouble(1);
+            }
+            
+            // Get total paid
+            ResultSet rs2 = stmt.executeQuery("SELECT SUM(payment_amount) FROM payments");
+            double totalPaid = 0;
+            if (rs2.next()) {
+                totalPaid = rs2.getDouble(1);
+            }
+            
+            return "$" + String.format("%.2f", totalPayable - totalPaid);
+            
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return "$0.00";
+    }
+    
+    private String getTodayCollection() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(
+                 "SELECT SUM(payment_amount) FROM payments WHERE DATE(payment_date) = CURDATE()")) {
+            
+            if (rs.next()) {
+                return "$" + String.format("%.2f", rs.getDouble(1));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return "$0.00";
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\EditCustomerFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+import models.Customer;
+
+public class EditCustomerFrame extends Frame {
+    private int customerId;
+    private TextField tfFirstName, tfLastName, tfEmail, tfPhone;
+    private TextArea taAddress;
+    private Button btnUpdate, btnCancel;
+    
+    public EditCustomerFrame(int customerId) {
+        this.customerId = customerId;
+        setTitle("Edit Customer - ID: " + customerId);
+        setSize(500, 400);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("Edit Customer Details", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(150, 40, 200, 30);
+        
+        Label lblFirstName = new Label("First Name:");
+        lblFirstName.setBounds(50, 90, 100, 25);
+        tfFirstName = new TextField();
+        tfFirstName.setBounds(160, 90, 280, 25);
+        
+        Label lblLastName = new Label("Last Name:");
+        lblLastName.setBounds(50, 130, 100, 25);
+        tfLastName = new TextField();
+        tfLastName.setBounds(160, 130, 280, 25);
+        
+        Label lblEmail = new Label("Email:");
+        lblEmail.setBounds(50, 170, 100, 25);
+        tfEmail = new TextField();
+        tfEmail.setBounds(160, 170, 280, 25);
+        
+        Label lblPhone = new Label("Phone:");
+        lblPhone.setBounds(50, 210, 100, 25);
+        tfPhone = new TextField();
+        tfPhone.setBounds(160, 210, 280, 25);
+        
+        Label lblAddress = new Label("Address:");
+        lblAddress.setBounds(50, 250, 100, 25);
+        taAddress = new TextArea();
+        taAddress.setBounds(160, 250, 280, 60);
+        
+        btnUpdate = new Button("Update");
+        btnUpdate.setBounds(180, 330, 80, 30);
+        btnUpdate.addActionListener(e -> updateCustomer());
+        
+        btnCancel = new Button("Cancel");
+        btnCancel.setBounds(280, 330, 80, 30);
+        btnCancel.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblFirstName); add(tfFirstName);
+        add(lblLastName); add(tfLastName);
+        add(lblEmail); add(tfEmail);
+        add(lblPhone); add(tfPhone);
+        add(lblAddress); add(taAddress);
+        add(btnUpdate); add(btnCancel);
+        
+        loadCustomerData();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadCustomerData() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(
+                 "SELECT * FROM customers WHERE customer_id = ?")) {
+            
+            pst.setInt(1, customerId);
+            ResultSet rs = pst.executeQuery();
+            
+            if (rs.next()) {
+                tfFirstName.setText(rs.getString("first_name"));
+                tfLastName.setText(rs.getString("last_name"));
+                tfEmail.setText(rs.getString("email"));
+                tfPhone.setText(rs.getString("phone"));
+                taAddress.setText(rs.getString("address"));
+            }
+        } catch (SQLException e) {
+            showMessage("Error loading customer: " + e.getMessage());
+        }
+    }
+    
+    private void updateCustomer() {
+        String sql = "UPDATE customers SET first_name = ?, last_name = ?, " +
+                    "email = ?, phone = ?, address = ? WHERE customer_id = ?";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            pst.setString(1, tfFirstName.getText());
+            pst.setString(2, tfLastName.getText());
+            pst.setString(3, tfEmail.getText());
+            pst.setString(4, tfPhone.getText());
+            pst.setString(5, taAddress.getText());
+            pst.setInt(6, customerId);
+            
+            pst.executeUpdate();
+            showMessage("Customer updated successfully!");
+            dispose();
+            
+        } catch (SQLException e) {
+            showMessage("Error updating customer: " + e.getMessage());
+        }
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\LoanApplicationsFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import database.DatabaseConnection;
+
+public class LoanApplicationsFrame extends Frame {
+    private List applicationList;
+    private TextArea taApplicationDetails;
+    private Button btnApprove, btnReject, btnRefresh;
+    private Choice choiceFilter;
+    
+    public LoanApplicationsFrame() {
+        setTitle("Loan Applications Management");
+        setSize(800, 600);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("Loan Applications", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 20));
+        lblTitle.setBounds(250, 40, 300, 30);
+        
+        // Filter
+        Label lblFilter = new Label("Filter:");
+        lblFilter.setBounds(50, 80, 50, 25);
+        
+        choiceFilter = new Choice();
+        choiceFilter.setBounds(110, 80, 150, 25);
+        choiceFilter.add("All Applications");
+        choiceFilter.add("Pending");
+        choiceFilter.add("Approved");
+        choiceFilter.add("Rejected");
+        choiceFilter.addItemListener(e -> loadApplications());
+        
+        // Applications List
+        Label lblList = new Label("Applications:");
+        lblList.setBounds(50, 120, 100, 25);
+        
+        applicationList = new List();
+        applicationList.setBounds(50, 150, 700, 200);
+        applicationList.addItemListener(e -> showApplicationDetails());
+        
+        // Details Area
+        Label lblDetails = new Label("Application Details:");
+        lblDetails.setBounds(50, 360, 150, 25);
+        
+        taApplicationDetails = new TextArea();
+        taApplicationDetails.setBounds(50, 390, 700, 150);
+        taApplicationDetails.setEditable(false);
+        
+        // Buttons
+        btnApprove = new Button("Approve");
+        btnApprove.setBounds(250, 550, 100, 30);
+        btnApprove.setBackground(new Color(76, 175, 80));
+        btnApprove.setForeground(Color.WHITE);
+        btnApprove.addActionListener(e -> processApplication("APPROVED"));
+        
+        btnReject = new Button("Reject");
+        btnReject.setBounds(370, 550, 100, 30);
+        btnReject.setBackground(new Color(244, 67, 54));
+        btnReject.setForeground(Color.WHITE);
+        btnReject.addActionListener(e -> processApplication("REJECTED"));
+        
+        btnRefresh = new Button("Refresh");
+        btnRefresh.setBounds(490, 550, 80, 30);
+        btnRefresh.addActionListener(e -> loadApplications());
+        
+        // Add components
+        add(lblTitle);
+        add(lblFilter); add(choiceFilter);
+        add(lblList); add(applicationList);
+        add(lblDetails); add(taApplicationDetails);
+        add(btnApprove); add(btnReject); add(btnRefresh);
+        
+        loadApplications();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadApplications() {
+        applicationList.removeAll();
+        String filter = choiceFilter.getSelectedItem();
+        
+        String sql = "SELECT la.*, c.first_name, c.last_name " +
+                    "FROM loan_applications la " +
+                    "JOIN customers c ON la.customer_id = c.customer_id";
+        
+        if (!filter.equals("All Applications")) {
+            sql += " WHERE la.status = '" + filter.toUpperCase() + "'";
+        }
+        
+        sql += " ORDER BY la.applied_date DESC";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
+            
+            while (rs.next()) {
+                String app = "App #" + rs.getInt("application_id") + 
+                            " - " + rs.getString("first_name") + " " + rs.getString("last_name") +
+                            " - $" + rs.getDouble("loan_amount") +
+                            " - " + rs.getString("status") +
+                            " - " + rs.getDate("applied_date");
+                applicationList.add(app);
+            }
+            
+            if (applicationList.getItemCount() == 0) {
+                applicationList.add("No applications found");
+            }
+            
+        } catch (SQLException e) {
+            showMessage("Error loading applications: " + e.getMessage());
+        }
+    }
+    
+    private void showApplicationDetails() {
+        String selected = applicationList.getSelectedItem();
+        if (selected != null && !selected.equals("No applications found")) {
+            int appId = Integer.parseInt(selected.split("#")[1].split(" ")[0]);
+            
+            String sql = "SELECT la.*, c.* FROM loan_applications la " +
+                        "JOIN customers c ON la.customer_id = c.customer_id " +
+                        "WHERE la.application_id = ?";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql)) {
+                
+                pst.setInt(1, appId);
+                ResultSet rs = pst.executeQuery();
+                
+                if (rs.next()) {
+                    // Calculate EMI
+                    double principal = rs.getDouble("loan_amount");
+                    double rate = rs.getDouble("interest_rate") / 100 / 12;
+                    int term = rs.getInt("loan_term");
+                    double emi = (principal * rate * Math.pow(1 + rate, term)) / 
+                               (Math.pow(1 + rate, term) - 1);
+                    
+                    String details = "APPLICATION DETAILS\n" +
+                                   "==================\n" +
+                                   "Application ID: " + rs.getInt("application_id") + "\n" +
+                                   "Customer: " + rs.getString("first_name") + " " + rs.getString("last_name") + "\n" +
+                                   "Email: " + rs.getString("email") + "\n" +
+                                   "Phone: " + rs.getString("phone") + "\n\n" +
+                                   "LOAN DETAILS\n" +
+                                   "============\n" +
+                                   "Amount Requested: $" + principal + "\n" +
+                                   "Interest Rate: " + rs.getDouble("interest_rate") + "% p.a.\n" +
+                                   "Term: " + term + " months\n" +
+                                   "Monthly EMI: $" + String.format("%.2f", emi) + "\n" +
+                                   "Purpose: " + rs.getString("purpose") + "\n\n" +
+                                   "FINANCIAL INFO\n" +
+                                   "==============\n" +
+                                   "Monthly Income: $" + rs.getDouble("monthly_income") + "\n" +
+                                   "Employer: " + rs.getString("employer") + "\n" +
+                                   "Debt-to-Income Ratio: " + String.format("%.2f%%", (emi/rs.getDouble("monthly_income")*100)) + "\n\n" +
+                                   "Status: " + rs.getString("status") + "\n" +
+                                   "Applied Date: " + rs.getTimestamp("applied_date");
+                    
+                    if (rs.getString("reviewed_date") != null) {
+                        details += "\nReviewed Date: " + rs.getTimestamp("reviewed_date");
+                        details += "\nReviewed By: " + rs.getString("reviewed_by");
+                    }
+                    
+                    if (rs.getString("rejection_reason") != null) {
+                        details += "\nRejection Reason: " + rs.getString("rejection_reason");
+                    }
+                    
+                    taApplicationDetails.setText(details);
+                    
+                    // Enable/disable buttons based on status
+                    String status = rs.getString("status");
+                    btnApprove.setEnabled(status.equals("PENDING"));
+                    btnReject.setEnabled(status.equals("PENDING"));
+                }
+            } catch (SQLException e) {
+                taApplicationDetails.setText("Error: " + e.getMessage());
+            }
+        }
+    }
+    
+    private void processApplication(String decision) {
+        String selected = applicationList.getSelectedItem();
+        if (selected == null || selected.equals("No applications found")) {
+            showMessage("Please select an application!");
+            return;
+        }
+        
+        int appId = Integer.parseInt(selected.split("#")[1].split(" ")[0]);
+        
+        if (decision.equals("APPROVED")) {
+            approveApplication(appId);
+        } else {
+            rejectApplication(appId);
+        }
+    }
+    
+    private void approveApplication(int applicationId) {
+        try (Connection conn = DatabaseConnection.getConnection()) {
+            conn.setAutoCommit(false);
+            
+            // Get application details
+            PreparedStatement pst1 = conn.prepareStatement(
+                "SELECT * FROM loan_applications WHERE application_id = ?");
+            pst1.setInt(1, applicationId);
+            ResultSet rs = pst1.executeQuery();
+            
+            if (rs.next()) {
+                // Create loan record
+                SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
+                Calendar cal = Calendar.getInstance();
+                String startDate = sdf.format(cal.getTime());
+                cal.add(Calendar.MONTH, rs.getInt("loan_term"));
+                String endDate = sdf.format(cal.getTime());
+                
+                PreparedStatement pst2 = conn.prepareStatement(
+                    "INSERT INTO loans (customer_id, loan_amount, interest_rate, loan_term, " +
+                    "start_date, end_date, status, application_id) VALUES (?, ?, ?, ?, ?, ?, 'ACTIVE', ?)");
+                
+                pst2.setInt(1, rs.getInt("customer_id"));
+                pst2.setDouble(2, rs.getDouble("loan_amount"));
+                pst2.setDouble(3, rs.getDouble("interest_rate"));
+                pst2.setInt(4, rs.getInt("loan_term"));
+                pst2.setDate(5, Date.valueOf(startDate));
+                pst2.setDate(6, Date.valueOf(endDate));
+                pst2.setInt(7, applicationId);
+                pst2.executeUpdate();
+                
+                // Update application status
+                PreparedStatement pst3 = conn.prepareStatement(
+                    "UPDATE loan_applications SET status = 'APPROVED', reviewed_date = NOW(), " +
+                    "reviewed_by = 'admin' WHERE application_id = ?");
+                pst3.setInt(1, applicationId);
+                pst3.executeUpdate();
+                
+                conn.commit();
+                showMessage("Loan application approved successfully!");
+                loadApplications();
+            }
+        } catch (SQLException e) {
+            showMessage("Error approving application: " + e.getMessage());
+        }
+    }
+    
+    private void rejectApplication(int applicationId) {
+        // Show rejection reason dialog
+        Dialog dialog = new Dialog(this, "Rejection Reason", true);
+        dialog.setLayout(null);
+        dialog.setSize(400, 200);
+        dialog.setLocationRelativeTo(this);
+        
+        Label lblReason = new Label("Please provide rejection reason:");
+        lblReason.setBounds(50, 50, 300, 25);
+        
+        TextArea taReason = new TextArea();
+        taReason.setBounds(50, 80, 300, 60);
+        
+        Button btnSubmit = new Button("Submit");
+        btnSubmit.setBounds(120, 150, 80, 30);
+        btnSubmit.addActionListener(e -> {
+            String reason = taReason.getText();
+            if (reason.isEmpty()) {
+                showMessage("Please provide a reason!");
+                return;
+            }
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(
+                     "UPDATE loan_applications SET status = 'REJECTED', reviewed_date = NOW(), " +
+                     "reviewed_by = 'admin', rejection_reason = ? WHERE application_id = ?")) {
+                
+                pst.setString(1, reason);
+                pst.setInt(2, applicationId);
+                pst.executeUpdate();
+                
+                dialog.dispose();
+                showMessage("Application rejected!");
+                loadApplications();
+                
+            } catch (SQLException ex) {
+                showMessage("Error: " + ex.getMessage());
+            }
+        });
+        
+        Button btnCancel = new Button("Cancel");
+        btnCancel.setBounds(220, 150, 80, 30);
+        btnCancel.addActionListener(e -> dialog.dispose());
+        
+        dialog.add(lblReason);
+        dialog.add(taReason);
+        dialog.add(btnSubmit);
+        dialog.add(btnCancel);
+        dialog.setVisible(true);
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\LoanFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import database.DatabaseConnection;
+
+public class LoanFrame extends Frame {
+    private Choice choiceCustomer;
+    private TextField tfLoanAmount, tfInterestRate, tfLoanTerm;
+    private TextField tfStartDate, tfEndDate, tfEMI;
+    private Button btnCalculate, btnSave, btnClear, btnView;
+    private TextArea taLoanDetails;
+    
+    public LoanFrame() {
+        setTitle("Loan Management");
+        setSize(600, 500);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("New Loan Application", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(200, 40, 200, 30);
+        
+        // Customer Selection
+        Label lblCustomer = new Label("Select Customer:");
+        lblCustomer.setBounds(50, 90, 120, 25);
+        choiceCustomer = new Choice();
+        choiceCustomer.setBounds(180, 90, 350, 25);
+        loadCustomers();
+        
+        // Loan Details
+        Label lblAmount = new Label("Loan Amount:");
+        lblAmount.setBounds(50, 130, 120, 25);
+        tfLoanAmount = new TextField();
+        tfLoanAmount.setBounds(180, 130, 150, 25);
+        
+        Label lblRate = new Label("Interest Rate (%):");
+        lblRate.setBounds(50, 170, 120, 25);
+        tfInterestRate = new TextField();
+        tfInterestRate.setBounds(180, 170, 150, 25);
+        
+        Label lblTerm = new Label("Loan Term (months):");
+        lblTerm.setBounds(50, 210, 120, 25);
+        tfLoanTerm = new TextField();
+        tfLoanTerm.setBounds(180, 210, 150, 25);
+        
+        Label lblStartDate = new Label("Start Date:");
+        lblStartDate.setBounds(50, 250, 120, 25);
+        tfStartDate = new TextField();
+        tfStartDate.setBounds(180, 250, 150, 25);
+        tfStartDate.setText(getCurrentDate());
+        
+        Label lblEndDate = new Label("End Date:");
+        lblEndDate.setBounds(350, 250, 80, 25);
+        tfEndDate = new TextField();
+        tfEndDate.setBounds(430, 250, 100, 25);
+        tfEndDate.setEditable(false);
+        
+        Label lblEMI = new Label("Monthly EMI:");
+        lblEMI.setBounds(350, 130, 80, 25);
+        tfEMI = new TextField();
+        tfEMI.setBounds(430, 130, 100, 25);
+        tfEMI.setEditable(false);
+        
+        // Buttons
+        btnCalculate = new Button("Calculate");
+        btnCalculate.setBounds(350, 170, 80, 30);
+        btnCalculate.addActionListener(e -> calculateLoan());
+        
+        btnSave = new Button("Save Loan");
+        btnSave.setBounds(150, 300, 100, 30);
+        btnSave.addActionListener(e -> saveLoan());
+        
+        btnView = new Button("View Loans");
+        btnView.setBounds(270, 300, 100, 30);
+        btnView.addActionListener(e -> viewLoans());
+        
+        btnClear = new Button("Clear");
+        btnClear.setBounds(390, 300, 80, 30);
+        btnClear.addActionListener(e -> clearFields());
+        
+        // Loan Details Display
+        Label lblDetails = new Label("Loan Summary:");
+        lblDetails.setBounds(50, 340, 100, 25);
+        taLoanDetails = new TextArea();
+        taLoanDetails.setBounds(50, 370, 500, 100);
+        taLoanDetails.setEditable(false);
+        
+        // Add all components
+        add(lblTitle);
+        add(lblCustomer); add(choiceCustomer);
+        add(lblAmount); add(tfLoanAmount);
+        add(lblRate); add(tfInterestRate);
+        add(lblTerm); add(tfLoanTerm);
+        add(lblStartDate); add(tfStartDate);
+        add(lblEndDate); add(tfEndDate);
+        add(lblEMI); add(tfEMI);
+        add(btnCalculate); add(btnSave);
+        add(btnView); add(btnClear);
+        add(lblDetails); add(taLoanDetails);
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadCustomers() {
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery("SELECT customer_id, first_name, last_name FROM customers")) {
+            
+            choiceCustomer.add("-- Select Customer --");
+            while (rs.next()) {
+                String customer = rs.getInt("customer_id") + " - " + 
+                                rs.getString("first_name") + " " + 
+                                rs.getString("last_name");
+                choiceCustomer.add(customer);
+            }
+        } catch (SQLException e) {
+            showMessage("Error loading customers: " + e.getMessage());
+        }
+    }
+    
+    private void calculateLoan() {
+        try {
+            double principal = Double.parseDouble(tfLoanAmount.getText());
+            double rate = Double.parseDouble(tfInterestRate.getText()) / 100 / 12;
+            int term = Integer.parseInt(tfLoanTerm.getText());
+            
+            // Calculate EMI
+            double emi = (principal * rate * Math.pow(1 + rate, term)) / 
+                        (Math.pow(1 + rate, term) - 1);
+            
+            tfEMI.setText(String.format("%.2f", emi));
+            
+            // Calculate end date
+            SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
+            Calendar cal = Calendar.getInstance();
+            cal.add(Calendar.MONTH, term);
+            tfEndDate.setText(sdf.format(cal.getTime()));
+            
+            // Show loan summary
+            double totalAmount = emi * term;
+            double totalInterest = totalAmount - principal;
+            
+            String summary = "Loan Summary:\n" +
+                           "Principal Amount: $" + String.format("%.2f", principal) + "\n" +
+                           "Monthly EMI: $" + String.format("%.2f", emi) + "\n" +
+                           "Total Amount: $" + String.format("%.2f", totalAmount) + "\n" +
+                           "Total Interest: $" + String.format("%.2f", totalInterest) + "\n" +
+                           "Interest Rate: " + tfInterestRate.getText() + "% per annum";
+            
+            taLoanDetails.setText(summary);
+            
+        } catch (NumberFormatException e) {
+            showMessage("Please enter valid numeric values!");
+        }
+    }
+    
+    private void saveLoan() {
+        if (choiceCustomer.getSelectedIndex() == 0) {
+            showMessage("Please select a customer!");
+            return;
+        }
+        
+        try {
+            String customerStr = choiceCustomer.getSelectedItem();
+            int customerId = Integer.parseInt(customerStr.split(" - ")[0]);
+            
+            String sql = "INSERT INTO loans (customer_id, loan_amount, interest_rate, loan_term, start_date, end_date) VALUES (?, ?, ?, ?, ?, ?)";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql)) {
+                
+                pst.setInt(1, customerId);
+                pst.setDouble(2, Double.parseDouble(tfLoanAmount.getText()));
+                pst.setDouble(3, Double.parseDouble(tfInterestRate.getText()));
+                pst.setInt(4, Integer.parseInt(tfLoanTerm.getText()));
+                pst.setDate(5, Date.valueOf(tfStartDate.getText()));
+                pst.setDate(6, Date.valueOf(tfEndDate.getText()));
+                
+                pst.executeUpdate();
+                showMessage("Loan saved successfully!");
+                clearFields();
+            }
+        } catch (Exception e) {
+            showMessage("Error saving loan: " + e.getMessage());
+        }
+    }
+    
+    private void viewLoans() {
+        new ViewLoansFrame().setVisible(true);
+    }
+    
+    private void clearFields() {
+        choiceCustomer.select(0);
+        tfLoanAmount.setText("");
+        tfInterestRate.setText("");
+        tfLoanTerm.setText("");
+        tfStartDate.setText(getCurrentDate());
+        tfEndDate.setText("");
+        tfEMI.setText("");
+        taLoanDetails.setText("");
+    }
+    
+    private String getCurrentDate() {
+        return new SimpleDateFormat("yyyy-MM-dd").format(new java.util.Date());
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\LoginFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class LoginFrame extends Frame {
+    private TextField tfUsername, tfPassword;
+    private Button btnLogin, btnCancel;
+    
+    public LoginFrame() {
+        setTitle("Loan Management System - Login");
+        setSize(400, 300);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        // Components
+        Label lblTitle = new Label("Login to System", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 20));
+        lblTitle.setBounds(100, 50, 200, 30);
+        
+        Label lblUsername = new Label("Username:");
+        lblUsername.setBounds(80, 100, 80, 25);
+        
+        tfUsername = new TextField();
+        tfUsername.setBounds(170, 100, 150, 25);
+        
+        Label lblPassword = ********;
+        lblPassword.setBounds(80, 140, 80, 25);
+        
+        tfPassword = ********;
+        tfPassword.setEchoChar('*');
+        tfPassword.setBounds(170, 140, 150, 25);
+        
+        btnLogin = new Button("Login");
+        btnLogin.setBounds(120, 190, 80, 30);
+        btnLogin.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent e) {
+                login();
+            }
+        });
+        
+        btnCancel = new Button("Cancel");
+        btnCancel.setBounds(220, 190, 80, 30);
+        btnCancel.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent e) {
+                System.exit(0);
+            }
+        });
+        
+        // Add components
+        add(lblTitle);
+        add(lblUsername);
+        add(tfUsername);
+        add(lblPassword);
+        add(tfPassword);
+        add(btnLogin);
+        add(btnCancel);
+        
+        // Window closing event
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                System.exit(0);
+            }
+        });
+    }
+    
+    private void login() {
+    String username = tfUsername.getText();
+    String password = ********;
+    
+    try (Connection conn = DatabaseConnection.getConnection();
+         PreparedStatement pst = conn.prepareStatement(
+             "SELECT * FROM users WHERE username = ? AND password = ********
+        
+        pst.setString(1, username);
+        pst.setString(2, password);
+        ResultSet rs = pst.executeQuery();
+        
+        if (rs.next()) {
+            dispose();
+            String role = rs.getString("role");
+            
+            if ("ADMIN".equals(role)) {
+                new MainFrame().setVisible(true);
+            } else if ("CUSTOMER".equals(role)) {
+                new CustomerMainFrame(username).setVisible(true);
+            } else {
+                showMessage("Unknown user role!");
+            }
+        } else {
+            showMessage("Invalid username or password!");
+        }
+    } catch (SQLException e) {
+        showMessage("Database error: " + e.getMessage());
+    }
+}
+
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(300, 100);
+        dialog.setLocationRelativeTo(this);
+        
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\MainFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+
+public class MainFrame extends Frame {
+    
+    public MainFrame() {
+        setTitle("Loan Management System - Main Menu");
+        setSize(800, 600);
+        setLayout(new BorderLayout());
+        setLocationRelativeTo(null);
+        
+        // Menu Bar
+        MenuBar menuBar = new MenuBar();
+        
+        Menu fileMenu = new Menu("File");
+        MenuItem exitItem = new MenuItem("Exit");
+        exitItem.addActionListener(e -> System.exit(0));
+        fileMenu.add(exitItem);
+        
+        Menu customerMenu = new Menu("Customers");
+        MenuItem addCustomerItem = new MenuItem("Add Customer");
+        MenuItem viewCustomersItem = new MenuItem("View Customers");
+        addCustomerItem.addActionListener(e -> new CustomerFrame().setVisible(true));
+        viewCustomersItem.addActionListener(e -> new ViewCustomersFrame().setVisible(true));
+        customerMenu.add(addCustomerItem);
+        customerMenu.add(viewCustomersItem);
+        
+        Menu loanMenu = new Menu("Loans");
+        MenuItem newLoanItem = new MenuItem("New Loan");
+        MenuItem viewLoansItem = new MenuItem("View Loans");
+        newLoanItem.addActionListener(e -> new LoanFrame().setVisible(true));
+        viewLoansItem.addActionListener(e -> new ViewLoansFrame().setVisible(true));
+        loanMenu.add(newLoanItem);
+        loanMenu.add(viewLoansItem);
+        
+        menuBar.add(fileMenu);
+        menuBar.add(customerMenu);
+        menuBar.add(loanMenu);
+        setMenuBar(menuBar);
+        
+        // Main Panel with Dashboard
+        Panel mainPanel = new Panel();
+        mainPanel.setLayout(new BorderLayout());
+        
+        // Add Dashboard at top
+        DashboardPanel dashboard = new DashboardPanel();
+        mainPanel.add(dashboard, BorderLayout.NORTH);
+        
+        // Menu buttons panel
+        Panel buttonPanel = new Panel();
+        buttonPanel.setLayout(new GridLayout(2, 2, 20, 20));
+        buttonPanel.setBackground(Color.LIGHT_GRAY);
+        
+        Button btnCustomers = new Button("Manage Customers");
+        btnCustomers.setFont(new Font("Arial", Font.BOLD, 16));
+        btnCustomers.addActionListener(e -> new ViewCustomersFrame().setVisible(true));
+        
+        Button btnLoans = new Button("Manage Loans");
+        btnLoans.setFont(new Font("Arial", Font.BOLD, 16));
+        btnLoans.addActionListener(e -> new LoanFrame().setVisible(true));
+        
+        Button btnReports = new Button("Reports");
+        btnReports.setFont(new Font("Arial", Font.BOLD, 16));
+        btnReports.addActionListener(e -> new ReportsFrame().setVisible(true));
+        
+        Button btnSettings = new Button("Settings");
+        btnSettings.setFont(new Font("Arial", Font.BOLD, 16));
+        btnSettings.addActionListener(e -> new SettingsFrame().setVisible(true));
+        
+        buttonPanel.add(btnCustomers);
+        buttonPanel.add(btnLoans);
+        buttonPanel.add(btnReports);
+        buttonPanel.add(btnSettings);
+        
+        mainPanel.add(buttonPanel, BorderLayout.CENTER);
+        
+        add(mainPanel, BorderLayout.CENTER);
+        
+        // Status Bar
+        Label statusBar = new Label("Welcome to Loan Management System");
+        statusBar.setBackground(Color.GRAY);
+        statusBar.setForeground(Color.WHITE);
+        add(statusBar, BorderLayout.SOUTH);
+        
+        // Window closing event
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                System.exit(0);
+            }
+        });
+        // In MainFrame constructor, after creating loanMenu:
+
+MenuItem loanApplicationsItem = new MenuItem("Loan Applications");
+loanApplicationsItem.addActionListener(e -> new LoanApplicationsFrame().setVisible(true));
+loanMenu.add(loanApplicationsItem);
+loanMenu.addSeparator(); // Add separator before other items
+
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\MyApplicationsFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class MyApplicationsFrame extends Frame {
+    private int customerId;
+    private List applicationList;
+    private TextArea taDetails;
+    
+    public MyApplicationsFrame(int customerId) {
+        this.customerId = customerId;
+        setTitle("My Loan Applications");
+        setSize(700, 500);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("My Loan Applications", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(250, 40, 200, 30);
+        
+        Label lblList = new Label("Applications:");
+        lblList.setBounds(50, 80, 100, 25);
+        
+        applicationList = new List();
+        applicationList.setBounds(50, 110, 600, 150);
+        applicationList.addItemListener(e -> showDetails());
+        
+        Label lblDetails = new Label("Application Details:");
+        lblDetails.setBounds(50, 270, 150, 25);
+        
+        taDetails = new TextArea();
+        taDetails.setBounds(50, 300, 600, 140);
+        taDetails.setEditable(false);
+        
+        Button btnClose = new Button("Close");
+        btnClose.setBounds(310, 455, 80, 30);
+        btnClose.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblList); add(applicationList);
+        add(lblDetails); add(taDetails);
+        add(btnClose);
+        
+        loadApplications();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadApplications() {
+        applicationList.removeAll();
+        
+        String sql = "SELECT * FROM loan_applications WHERE customer_id = ? ORDER BY applied_date DESC";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            pst.setInt(1, customerId);
+            ResultSet rs = pst.executeQuery();
+            
+            while (rs.next()) {
+                String status = rs.getString("status");
+                Color statusColor = Color.BLACK;
+                
+                if (status.equals("APPROVED")) statusColor = Color.GREEN;
+                else if (status.equals("REJECTED")) statusColor = Color.RED;
+                else if (status.equals("PENDING")) statusColor = Color.ORANGE;
+                
+                String app = "App #" + rs.getInt("application_id") + 
+                           " - $" + rs.getDouble("loan_amount") + 
+                           " - " + status + 
+                           " - " + rs.getDate("applied_date");
+                applicationList.add(app);
+            }
+            
+            if (applicationList.getItemCount() == 0) {
+                applicationList.add("No applications found");
+            }
+            
+        } catch (SQLException e) {
+            applicationList.add("Error: " + e.getMessage());
+        }
+    }
+    
+    private void showDetails() {
+        String selected = applicationList.getSelectedItem();
+        if (selected != null && !selected.equals("No applications found")) {
+            int appId = Integer.parseInt(selected.split("#")[1].split(" ")[0]);
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(
+                     "SELECT * FROM loan_applications WHERE application_id = ?")) {
+                
+                pst.setInt(1, appId);
+                ResultSet rs = pst.executeQuery();
+                
+                if (rs.next()) {
+                    String details = "Application ID: " + rs.getInt("application_id") + "\n" +
+                                   "Amount: $" + rs.getDouble("loan_amount") + "\n" +
+                                   "Interest Rate: " + rs.getDouble("interest_rate") + "%\n" +
+                                   "Term: " + rs.getInt("loan_term") + " months\n" +
+                                   "Purpose: " + rs.getString("purpose") + "\n" +
+                                   "Status: " + rs.getString("status") + "\n" +
+                                   "Applied Date: " + rs.getTimestamp("applied_date");
+                    
+                    if (rs.getString("reviewed_date") != null) {
+                        details += "\nReviewed Date: " + rs.getTimestamp("reviewed_date");
+                    }
+                    
+                    if (rs.getString("rejection_reason") != null) {
+                        details += "\nRejection Reason: " + rs.getString("rejection_reason");
+                    }
+                    
+                    taDetails.setText(details);
+                }
+            } catch (SQLException e) {
+                taDetails.setText("Error: " + e.getMessage());
+            }
+        }
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\PaymentFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import java.text.SimpleDateFormat;
+import database.DatabaseConnection;
+
+public class PaymentFrame extends Frame {
+    private int loanId;
+    private Label lblLoanInfo, lblBalance;
+    private TextField tfAmount, tfDate;
+    private Choice choiceMethod;
+    private TextArea taRemarks;
+    private Button btnPay, btnCancel;
+    
+    public PaymentFrame(int loanId) {
+        this.loanId = loanId;
+        setTitle("Make Payment - Loan #" + loanId);
+        setSize(500, 400);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("Payment Details", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(150, 40, 200, 30);
+        
+        lblLoanInfo = new Label();
+        lblLoanInfo.setBounds(50, 80, 400, 25);
+        
+        lblBalance = new Label();
+        lblBalance.setBounds(50, 110, 400, 25);
+        lblBalance.setForeground(Color.RED);
+        
+        Label lblAmount = new Label("Payment Amount:");
+        lblAmount.setBounds(50, 150, 120, 25);
+        tfAmount = new TextField();
+        tfAmount.setBounds(180, 150, 150, 25);
+        
+        Label lblDate = new Label("Payment Date:");
+        lblDate.setBounds(50, 190, 120, 25);
+        tfDate = new TextField();
+        tfDate.setBounds(180, 190, 150, 25);
+        tfDate.setText(new SimpleDateFormat("yyyy-MM-dd").format(new java.util.Date()));
+        
+        Label lblMethod = new Label("Payment Method:");
+        lblMethod.setBounds(50, 230, 120, 25);
+        choiceMethod = new Choice();
+        choiceMethod.setBounds(180, 230, 150, 25);
+        choiceMethod.add("Cash");
+        choiceMethod.add("Bank Transfer");
+        choiceMethod.add("Check");
+        choiceMethod.add("Online");
+        
+        Label lblRemarks = new Label("Remarks:");
+        lblRemarks.setBounds(50, 270, 120, 25);
+        taRemarks = new TextArea();
+        taRemarks.setBounds(180, 270, 250, 60);
+        
+        btnPay = new Button("Make Payment");
+        btnPay.setBounds(150, 350, 100, 30);
+        btnPay.addActionListener(e -> makePayment());
+        
+        btnCancel = new Button("Cancel");
+        btnCancel.setBounds(270, 350, 80, 30);
+        btnCancel.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblLoanInfo);
+        add(lblBalance);
+        add(lblAmount); add(tfAmount);
+        add(lblDate); add(tfDate);
+        add(lblMethod); add(choiceMethod);
+        add(lblRemarks); add(taRemarks);
+        add(btnPay); add(btnCancel);
+        
+        loadLoanInfo();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadLoanInfo() {
+        String sql = "SELECT l.*, c.first_name, c.last_name " +
+                    "FROM loans l JOIN customers c ON l.customer_id = c.customer_id " +
+                    "WHERE l.loan_id = ?";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            pst.setInt(1, loanId);
+            ResultSet rs = pst.executeQuery();
+            
+            if (rs.next()) {
+                String info = "Customer: " + rs.getString("first_name") + " " + 
+                             rs.getString("last_name") + " | Amount: $" + 
+                             rs.getDouble("loan_amount");
+                lblLoanInfo.setText(info);
+                
+                // Calculate balance
+                double totalPaid = getTotalPaid();
+                double loanAmount = rs.getDouble("loan_amount");
+                double rate = rs.getDouble("interest_rate") / 100 / 12;
+                int term = rs.getInt("loan_term");
+                
+                double emi = (loanAmount * rate * Math.pow(1 + rate, term)) / 
+                           (Math.pow(1 + rate, term) - 1);
+                double totalPayable = emi * term;
+                double balance = totalPayable - totalPaid;
+                
+                lblBalance.setText("Balance: $" + String.format("%.2f", balance) + 
+                                 " | EMI: $" + String.format("%.2f", emi));
+                tfAmount.setText(String.format("%.2f", emi));
+            }
+        } catch (SQLException e) {
+            showMessage("Error: " + e.getMessage());
+        }
+    }
+    
+    private double getTotalPaid() {
+        double total = 0;
+        String sql = "SELECT SUM(payment_amount) as total FROM payments WHERE loan_id = ?";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            pst.setInt(1, loanId);
+            ResultSet rs = pst.executeQuery();
+            
+            if (rs.next()) {
+                total = rs.getDouble("total");
+            }
+        } catch (SQLException e) {
+            showMessage("Error: " + e.getMessage());
+        }
+        
+        return total;
+    }
+    
+    private void makePayment() {
+        try {
+            String sql = "INSERT INTO payments (loan_id, payment_date, payment_amount, payment_method, remarks) VALUES (?, ?, ?, ?, ?)";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql)) {
+                
+                pst.setInt(1, loanId);
+                pst.setDate(2, Date.valueOf(tfDate.getText()));
+                pst.setDouble(3, Double.parseDouble(tfAmount.getText()));
+                pst.setString(4, choiceMethod.getSelectedItem());
+                pst.setString(5, taRemarks.getText());
+                
+                pst.executeUpdate();
+                showMessage("Payment recorded successfully!");
+                dispose();
+            }
+        } catch (Exception e) {
+            showMessage("Error: " + e.getMessage());
+        }
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+
+========================================
+
+FILE: src\views\ReportsFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class ReportsFrame extends Frame {
+    private TextArea taReport;
+    private Choice choiceReportType;
+    private Button btnGenerate, btnPrint, btnClose;
+    
+    public ReportsFrame() {
+        setTitle("Reports");
+        setSize(700, 500);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("Generate Reports", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(250, 40, 200, 30);
+        
+        Label lblType = new Label("Report Type:");
+        lblType.setBounds(50, 90, 100, 25);
+        
+        choiceReportType = new Choice();
+        choiceReportType.setBounds(160, 90, 200, 25);
+        choiceReportType.add("All Active Loans");
+        choiceReportType.add("Overdue Loans");
+        choiceReportType.add("Customer Summary");
+        choiceReportType.add("Payment History");
+        choiceReportType.add("Monthly Collection");
+        
+        btnGenerate = new Button("Generate Report");
+        btnGenerate.setBounds(380, 90, 120, 25);
+        btnGenerate.addActionListener(e -> generateReport());
+        
+        taReport = new TextArea();
+        taReport.setBounds(50, 130, 600, 300);
+        taReport.setEditable(false);
+        taReport.setFont(new Font("Courier", Font.PLAIN, 12));
+        
+        btnPrint = new Button("Print");
+        btnPrint.setBounds(250, 450, 80, 30);
+        
+        btnClose = new Button("Close");
+        btnClose.setBounds(350, 450, 80, 30);
+        btnClose.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblType);
+        add(choiceReportType);
+        add(btnGenerate);
+        add(taReport);
+        add(btnPrint);
+        add(btnClose);
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void generateReport() {
+        String reportType = choiceReportType.getSelectedItem();
+        String report = "";
+        
+        switch (reportType) {
+            case "All Active Loans":
+                report = generateActiveLoansReport();
+                break;
+            case "Customer Summary":
+                report = generateCustomerSummaryReport();
+                break;
+            case "Payment History":
+                report = generatePaymentHistoryReport();
+                break;
+            case "Monthly Collection":
+                report = generateMonthlyCollectionReport();
+                break;
+            default:
+                report = "Report not implemented yet.";
+        }
+        
+        taReport.setText(report);
+    }
+    
+    private String generateActiveLoansReport() {
+        StringBuilder report = new StringBuilder();
+        report.append("ACTIVE LOANS REPORT\n");
+        report.append("Generated: ").append(new java.util.Date()).append("\n");
+        report.append("=" .repeat(80)).append("\n\n");
+        report.append(String.format("%-10s %-25s %-15s %-10s %-10s %-10s%n",
+                     "Loan ID", "Customer Name", "Amount", "Rate %", "Term", "EMI"));
+        report.append("-" .repeat(80)).append("\n");
+        
+        String sql = "SELECT l.*, c.first_name, c.last_name FROM loans l " +
+                    "JOIN customers c ON l.customer_id = c.customer_id " +
+                    "WHERE l.status = 'ACTIVE'";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
+            
+            double totalLoanAmount = 0;
+            int count = 0;
+            
+            while (rs.next()) {
+                double principal = rs.getDouble("loan_amount");
+                double rate = rs.getDouble("interest_rate") / 100 / 12;
+                int term = rs.getInt("loan_term");
+                
+                double emi = (principal * rate * Math.pow(1 + rate, term)) / 
+                           (Math.pow(1 + rate, term) - 1);
+                
+                report.append(String.format("%-10d %-25s $%-14.2f %-10.2f %-10d $%-10.2f%n",
+                             rs.getInt("loan_id"),
+                             rs.getString("first_name") + " " + rs.getString("last_name"),
+                             principal,
+                             rs.getDouble("interest_rate"),
+                             term,
+                             emi));
+                
+                totalLoanAmount += principal;
+                count++;
+            }
+            
+            report.append("-" .repeat(80)).append("\n");
+            report.append(String.format("Total Active Loans: %d%n", count));
+            report.append(String.format("Total Loan Amount: $%.2f%n", totalLoanAmount));
+            
+        } catch (SQLException e) {
+            report.append("Error generating report: ").append(e.getMessage());
+        }
+        
+        return report.toString();
+    }
+    
+    private String generateCustomerSummaryReport() {
+    StringBuilder report = new StringBuilder();
+    report.append("CUSTOMER SUMMARY REPORT\n");
+    report.append("Generated: ").append(new java.util.Date()).append("\n");
+    report.append("=" .repeat(80)).append("\n\n");
+    
+    String sql = "SELECT c.*, COUNT(l.loan_id) as loan_count, " +
+                "SUM(l.loan_amount) as total_borrowed " +
+                "FROM customers c " +
+                "LEFT JOIN loans l ON c.customer_id = l.customer_id " +
+                "GROUP BY c.customer_id";
+    
+    try (Connection conn = DatabaseConnection.getConnection();
+         Statement stmt = conn.createStatement();
+         ResultSet rs = stmt.executeQuery(sql)) {
+        
+        report.append(String.format("%-20s %-30s %-15s %-15s%n",
+                     "Customer Name", "Email", "Loans", "Total Borrowed"));
+        report.append("-" .repeat(80)).append("\n");
+        
+        int totalCustomers = 0;
+        double grandTotal = 0;
+        
+        while (rs.next()) {
+            String name = rs.getString("first_name") + " " + rs.getString("last_name");
+            report.append(String.format("%-20s %-30s %-15d $%-14.2f%n",
+                         name,
+                         rs.getString("email"),
+                         rs.getInt("loan_count"),
+                         rs.getDouble("total_borrowed")));
+            
+            totalCustomers++;
+            grandTotal += rs.getDouble("total_borrowed");
+        }
+        
+        report.append("-" .repeat(80)).append("\n");
+        report.append(String.format("Total Customers: %d%n", totalCustomers));
+        report.append(String.format("Total Amount Borrowed: $%.2f%n", grandTotal));
+        
+    } catch (SQLException e) {
+        report.append("Error: ").append(e.getMessage());
+    }
+    
+    return report.toString();
+}
+
+private String generatePaymentHistoryReport() {
+    StringBuilder report = new StringBuilder();
+    report.append("PAYMENT HISTORY REPORT\n");
+    report.append("Generated: ").append(new java.util.Date()).append("\n");
+    report.append("=" .repeat(80)).append("\n\n");
+    
+    String sql = "SELECT p.*, l.loan_amount, c.first_name, c.last_name " +
+                "FROM payments p " +
+                "JOIN loans l ON p.loan_id = l.loan_id " +
+                "JOIN customers c ON l.customer_id = c.customer_id " +
+                "ORDER BY p.payment_date DESC";
+    
+    try (Connection conn = DatabaseConnection.getConnection();
+         Statement stmt = conn.createStatement();
+         ResultSet rs = stmt.executeQuery(sql)) {
+        
+        report.append(String.format("%-12s %-20s %-15s %-15s %-15s%n",
+                     "Date", "Customer", "Loan Amount", "Payment", "Method"));
+        report.append("-" .repeat(80)).append("\n");
+        
+        double totalPayments = 0;
+        
+        while (rs.next()) {
+            String name = rs.getString("first_name") + " " + rs.getString("last_name");
+            report.append(String.format("%-12s %-20s $%-14.2f $%-14.2f %-15s%n",
+                         rs.getDate("payment_date"),
+                         name,
+                         rs.getDouble("loan_amount"),
+                         rs.getDouble("payment_amount"),
+                         rs.getString("payment_method")));
+            
+            totalPayments += rs.getDouble("payment_amount");
+        }
+        
+        report.append("-" .repeat(80)).append("\n");
+        report.append(String.format("Total Payments Collected: $%.2f%n", totalPayments));
+        
+    } catch (SQLException e) {
+        report.append("Error: ").append(e.getMessage());
+    }
+    
+    return report.toString();
+}
+
+private String generateMonthlyCollectionReport() {
+    StringBuilder report = new StringBuilder();
+    report.append("MONTHLY COLLECTION REPORT\n");
+    report.append("Generated: ").append(new java.util.Date()).append("\n");
+    report.append("=" .repeat(80)).append("\n\n");
+    
+    String sql = "SELECT YEAR(payment_date) as year, MONTH(payment_date) as month, " +
+                "COUNT(*) as payment_count, SUM(payment_amount) as total " +
+                "FROM payments " +
+                "GROUP BY YEAR(payment_date), MONTH(payment_date) " +
+                "ORDER BY year DESC, month DESC";
+    
+    try (Connection conn = DatabaseConnection.getConnection();
+         Statement stmt = conn.createStatement();
+         ResultSet rs = stmt.executeQuery(sql)) {
+        
+        report.append(String.format("%-10s %-15s %-20s%n",
+                     "Month", "Payments", "Total Collected"));
+        report.append("-" .repeat(50)).append("\n");
+        
+        double grandTotal = 0;
+        
+        while (rs.next()) {
+            String monthYear = rs.getInt("month") + "/" + rs.getInt("year");
+            report.append(String.format("%-10s %-15d $%-19.2f%n",
+                         monthYear,
+                         rs.getInt("payment_count"),
+                         rs.getDouble("total")));
+            
+            grandTotal += rs.getDouble("total");
+        }
+        
+        report.append("-" .repeat(50)).append("\n");
+        report.append(String.format("Grand Total: $%.2f%n", grandTotal));
+        
+    } catch (SQLException e) {
+        report.append("Error: ").append(e.getMessage());
+    }
+    
+    return report.toString();
+}
+}
+
+
+========================================
+
+FILE: src\views\SettingsFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class SettingsFrame extends Frame {
+    private TextField tfOldPassword, tfNewPassword, tfConfirmPassword;
+    private TextField tfCompanyName, tfCompanyAddress, tfCompanyPhone;
+    private Button btnChangePassword, btnSaveCompany;
+    
+    public SettingsFrame() {
+        setTitle("Settings");
+        setSize(600, 450);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("System Settings", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(200, 40, 200, 30);
+        
+        // Change Password Section
+        Label lblPasswordSection = new Label("Change Password");
+        lblPasswordSection.setFont(new Font("Arial", Font.BOLD, 14));
+        lblPasswordSection.setBounds(50, 90, 150, 25);
+        
+        Label lblOldPassword = ********;
+        lblOldPassword.setBounds(50, 120, 120, 25);
+        tfOldPassword = ********;
+        tfOldPassword.setEchoChar('*');
+        tfOldPassword.setBounds(180, 120, 200, 25);
+        
+        Label lblNewPassword = ********;
+        lblNewPassword.setBounds(50, 160, 120, 25);
+        tfNewPassword = ********;
+        tfNewPassword.setEchoChar('*');
+        tfNewPassword.setBounds(180, 160, 200, 25);
+        
+        Label lblConfirmPassword = ********;
+        lblConfirmPassword.setBounds(50, 200, 120, 25);
+        tfConfirmPassword = ********;
+        tfConfirmPassword.setEchoChar('*');
+        tfConfirmPassword.setBounds(180, 200, 200, 25);
+        
+        btnChangePassword = ********;
+        btnChangePassword.setBounds(180, 240, 120, 30);
+        btnChangePassword.addActionListener(e -> changePassword());
+        
+        // Company Info Section
+        Label lblCompanySection = new Label("Company Information");
+        lblCompanySection.setFont(new Font("Arial", Font.BOLD, 14));
+        lblCompanySection.setBounds(50, 290, 200, 25);
+        
+        Label lblCompanyName = new Label("Company Name:");
+        lblCompanyName.setBounds(50, 320, 120, 25);
+        tfCompanyName = new TextField("Loan Management System");
+        tfCompanyName.setBounds(180, 320, 350, 25);
+        
+        Label lblCompanyAddress = new Label("Address:");
+        lblCompanyAddress.setBounds(50, 360, 120, 25);
+        tfCompanyAddress = new TextField();
+        tfCompanyAddress.setBounds(180, 360, 350, 25);
+        
+        btnSaveCompany = new Button("Save Company Info");
+        btnSaveCompany.setBounds(180, 400, 150, 30);
+        btnSaveCompany.addActionListener(e -> saveCompanyInfo());
+        
+        // Add all components
+        add(lblTitle);
+        add(lblPasswordSection);
+        add(lblOldPassword); add(tfOldPassword);
+        add(lblNewPassword); add(tfNewPassword);
+        add(lblConfirmPassword); add(tfConfirmPassword);
+        add(btnChangePassword);
+        add(lblCompanySection);
+        add(lblCompanyName); add(tfCompanyName);
+        add(lblCompanyAddress); add(tfCompanyAddress);
+        add(btnSaveCompany);
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void changePassword() {
+        String oldPassword = ********;
+        String newPassword = ********;
+        String confirmPassword = ********;
+        
+        if (!newPassword.equals(confirmPassword)) {
+            showMessage("New passwords do not match!");
+            return;
+        }
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(
+                 "UPDATE users SET password = ********
+            
+            pst.setString(1, newPassword);
+            pst.setString(2, oldPassword);
+            
+            int updated = pst.executeUpdate();
+            if (updated > 0) {
+                showMessage("Password changed successfully!");
+                tfOldPassword.setText("");
+                tfNewPassword.setText("");
+                tfConfirmPassword.setText("");
+            } else {
+                showMessage("Old password is incorrect!");
+            }
+            
+        } catch (SQLException e) {
+            showMessage("Error: " + e.getMessage());
+        }
+    }
+    
+    private void saveCompanyInfo() {
+        // This is just a placeholder - you could save this to a config file or database
+        showMessage("Company information saved successfully!");
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\ViewCustomersFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class ViewCustomersFrame extends Frame {
+    private List customerList;
+    private TextArea taCustomerDetails;
+    private TextField tfSearch;
+    private Button btnSearch, btnEdit, btnDelete, btnRefresh;
+    
+    public ViewCustomersFrame() {
+        setTitle("Customer Management");
+        setSize(700, 500);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("Customer List", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(250, 40, 200, 30);
+        
+        // Search Panel
+        Label lblSearch = new Label("Search:");
+        lblSearch.setBounds(50, 80, 60, 25);
+        tfSearch = new TextField();
+        tfSearch.setBounds(120, 80, 200, 25);
+        btnSearch = new Button("Search");
+        btnSearch.setBounds(330, 80, 80, 25);
+        btnSearch.addActionListener(e -> searchCustomers());
+        
+        // Customer List
+        Label lblList = new Label("Customers:");
+        lblList.setBounds(50, 120, 100, 25);
+        customerList = new List();
+        customerList.setBounds(50, 150, 600, 150);
+        customerList.addItemListener(e -> showCustomerDetails());
+        
+        // Details Area
+        Label lblDetails = new Label("Customer Details:");
+        lblDetails.setBounds(50, 310, 120, 25);
+        taCustomerDetails = new TextArea();
+        taCustomerDetails.setBounds(50, 340, 600, 100);
+        taCustomerDetails.setEditable(false);
+        
+        // Buttons
+        btnEdit = new Button("Edit");
+        btnEdit.setBounds(200, 450, 80, 30);
+        btnEdit.addActionListener(e -> editCustomer());
+        
+        btnDelete = new Button("Delete");
+        btnDelete.setBounds(300, 450, 80, 30);
+        btnDelete.addActionListener(e -> deleteCustomer());
+        
+        btnRefresh = new Button("Refresh");
+        btnRefresh.setBounds(400, 450, 80, 30);
+        btnRefresh.addActionListener(e -> loadCustomers(""));
+        
+        // Add components
+        add(lblTitle);
+        add(lblSearch); add(tfSearch); add(btnSearch);
+        add(lblList); add(customerList);
+        add(lblDetails); add(taCustomerDetails);
+        add(btnEdit); add(btnDelete); add(btnRefresh);
+        
+        loadCustomers("");
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadCustomers(String searchTerm) {
+        customerList.removeAll();
+        String sql = "SELECT * FROM customers WHERE first_name LIKE ? OR last_name LIKE ? OR email LIKE ?";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(sql)) {
+            
+            String search = "%" + searchTerm + "%";
+            pst.setString(1, search);
+            pst.setString(2, search);
+            pst.setString(3, search);
+            
+            ResultSet rs = pst.executeQuery();
+            
+            while (rs.next()) {
+                String customer = rs.getInt("customer_id") + " - " +
+                                rs.getString("first_name") + " " +
+                                rs.getString("last_name") + " - " +
+                                rs.getString("phone");
+                customerList.add(customer);
+            }
+        } catch (SQLException e) {
+            showMessage("Error: " + e.getMessage());
+        }
+    }
+    
+    private void showCustomerDetails() {
+        String selected = customerList.getSelectedItem();
+        if (selected != null) {
+            int customerId = Integer.parseInt(selected.split(" - ")[0]);
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(
+                     "SELECT * FROM customers WHERE customer_id = ?")) {
+                
+                pst.setInt(1, customerId);
+                ResultSet rs = pst.executeQuery();
+                
+                if (rs.next()) {
+                    String details = "Customer ID: " + rs.getInt("customer_id") + "\n" +
+                                   "Name: " + rs.getString("first_name") + " " + 
+                                   rs.getString("last_name") + "\n" +
+                                   "Email: " + rs.getString("email") + "\n" +
+                                   "Phone: " + rs.getString("phone") + "\n" +
+                                   "Address: " + rs.getString("address") + "\n" +
+                                   "Registered: " + rs.getTimestamp("created_date");
+                    
+                    taCustomerDetails.setText(details);
+                }
+            } catch (SQLException e) {
+                showMessage("Error: " + e.getMessage());
+            }
+        }
+    }
+    
+    private void searchCustomers() {
+        loadCustomers(tfSearch.getText());
+    }
+    
+    private void editCustomer() {
+        String selected = customerList.getSelectedItem();
+        if (selected == null) {
+            showMessage("Please select a customer to edit!");
+            return;
+        }
+        
+        int customerId = Integer.parseInt(selected.split(" - ")[0]);
+        new EditCustomerFrame(customerId).setVisible(true);
+    }
+    
+    private void deleteCustomer() {
+        String selected = customerList.getSelectedItem();
+        if (selected == null) {
+            showMessage("Please select a customer to delete!");
+            return;
+        }
+        
+        // Confirm deletion
+        Dialog confirm = new Dialog(this, "Confirm Delete", true);
+        confirm.setLayout(new FlowLayout());
+        confirm.setSize(300, 100);
+        confirm.setLocationRelativeTo(this);
+        
+        confirm.add(new Label("Are you sure you want to delete this customer?"));
+        
+        Button btnYes = new Button("Yes");
+        btnYes.addActionListener(e -> {
+            deleteCustomerConfirmed(Integer.parseInt(selected.split(" - ")[0]));
+            confirm.dispose();
+        });
+        
+        Button btnNo = new Button("No");
+        btnNo.addActionListener(e -> confirm.dispose());
+        
+        confirm.add(btnYes);
+        confirm.add(btnNo);
+        confirm.setVisible(true);
+    }
+    
+    private void deleteCustomerConfirmed(int customerId) {
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement pst = conn.prepareStatement(
+                 "DELETE FROM customers WHERE customer_id = ?")) {
+            
+            pst.setInt(1, customerId);
+            pst.executeUpdate();
+            showMessage("Customer deleted successfully!");
+            loadCustomers("");
+        } catch (SQLException e) {
+            showMessage("Error: Cannot delete customer with active loans!");
+        }
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
+
+
+========================================
+
+FILE: src\views\ViewLoansFrame.java
+
+========================================
+
+package views;
+
+import java.awt.*;
+import java.awt.event.*;
+import java.sql.*;
+import database.DatabaseConnection;
+
+public class ViewLoansFrame extends Frame {
+    private List loanList;
+    private TextArea taLoanDetails;
+    private Button btnRefresh, btnClose, btnPayment;
+    
+    public ViewLoansFrame() {
+        setTitle("View All Loans");
+        setSize(700, 500);
+        setLayout(null);
+        setLocationRelativeTo(null);
+        
+        Label lblTitle = new Label("All Loans", Label.CENTER);
+        lblTitle.setFont(new Font("Arial", Font.BOLD, 18));
+        lblTitle.setBounds(250, 40, 200, 30);
+        
+        Label lblLoans = new Label("Loan List:");
+        lblLoans.setBounds(50, 80, 100, 25);
+        
+        loanList = new List();
+        loanList.setBounds(50, 110, 600, 150);
+        loanList.addItemListener(e -> showLoanDetails());
+        
+        Label lblDetails = new Label("Loan Details:");
+        lblDetails.setBounds(50, 270, 100, 25);
+        
+        taLoanDetails = new TextArea();
+        taLoanDetails.setBounds(50, 300, 600, 120);
+        taLoanDetails.setEditable(false);
+        
+        btnRefresh = new Button("Refresh");
+        btnRefresh.setBounds(200, 440, 80, 30);
+        btnRefresh.addActionListener(e -> loadLoans());
+        
+        btnPayment = new Button("Make Payment");
+        btnPayment.setBounds(300, 440, 100, 30);
+        btnPayment.addActionListener(e -> makePayment());
+        
+        btnClose = new Button("Close");
+        btnClose.setBounds(420, 440, 80, 30);
+        btnClose.addActionListener(e -> dispose());
+        
+        add(lblTitle);
+        add(lblLoans);
+        add(loanList);
+        add(lblDetails);
+        add(taLoanDetails);
+        add(btnRefresh);
+        add(btnPayment);
+        add(btnClose);
+        
+        loadLoans();
+        
+        addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                dispose();
+            }
+        });
+    }
+    
+    private void loadLoans() {
+        loanList.removeAll();
+        String sql = "SELECT l.loan_id, c.first_name, c.last_name, l.loan_amount, l.status " +
+                    "FROM loans l JOIN customers c ON l.customer_id = c.customer_id";
+        
+        try (Connection conn = DatabaseConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
+            
+            while (rs.next()) {
+                String loan = "Loan #" + rs.getInt("loan_id") + " - " +
+                             rs.getString("first_name") + " " + 
+                             rs.getString("last_name") + " - $" +
+                             rs.getDouble("loan_amount") + " - " +
+                             rs.getString("status");
+                loanList.add(loan);
+            }
+        } catch (SQLException e) {
+            showMessage("Error loading loans: " + e.getMessage());
+        }
+    }
+    
+    private void showLoanDetails() {
+        String selected = loanList.getSelectedItem();
+        if (selected != null) {
+            int loanId = Integer.parseInt(selected.split("#")[1].split(" - ")[0]);
+            
+            String sql = "SELECT l.*, c.first_name, c.last_name, c.phone " +
+                        "FROM loans l JOIN customers c ON l.customer_id = c.customer_id " +
+                        "WHERE l.loan_id = ?";
+            
+            try (Connection conn = DatabaseConnection.getConnection();
+                 PreparedStatement pst = conn.prepareStatement(sql)) {
+                
+                pst.setInt(1, loanId);
+                ResultSet rs = pst.executeQuery();
+                
+                if (rs.next()) {
+                    double principal = rs.getDouble("loan_amount");
+                    double rate = rs.getDouble("interest_rate") / 100 / 12;
+                    int term = rs.getInt("loan_term");
+                    
+                    double emi = (principal * rate * Math.pow(1 + rate, term)) / 
+                                (Math.pow(1 + rate, term) - 1);
+                    
+                    String details = "Customer: " + rs.getString("first_name") + " " + 
+                                   rs.getString("last_name") + "\n" +
+                                   "Phone: " + rs.getString("phone") + "\n" +
+                                   "Loan Amount: $" + principal + "\n" +
+                                   "Interest Rate: " + rs.getDouble("interest_rate") + "%\n" +
+                                   "Term: " + term + " months\n" +
+                                   "Monthly EMI: $" + String.format("%.2f", emi) + "\n" +
+                                   "Start Date: " + rs.getDate("start_date") + "\n" +
+                                   "End Date: " + rs.getDate("end_date") + "\n" +
+                                   "Status: " + rs.getString("status");
+                    
+                    taLoanDetails.setText(details);
+                }
+            } catch (SQLException e) {
+                showMessage("Error: " + e.getMessage());
+            }
+        }
+    }
+    
+    private void makePayment() {
+        String selected = loanList.getSelectedItem();
+        if (selected == null) {
+            showMessage("Please select a loan first!");
+            return;
+        }
+        
+        int loanId = Integer.parseInt(selected.split("#")[1].split(" - ")[0]);
+        new PaymentFrame(loanId).setVisible(true);
+    }
+    
+    private void showMessage(String message) {
+        Dialog dialog = new Dialog(this, "Message", true);
+        dialog.setLayout(new FlowLayout());
+        dialog.setSize(350, 100);
+        dialog.setLocationRelativeTo(this);
+        dialog.add(new Label(message));
+        Button btnOK = new Button("OK");
+        btnOK.addActionListener(e -> dialog.dispose());
+        dialog.add(btnOK);
+        dialog.setVisible(true);
+    }
+}
+
